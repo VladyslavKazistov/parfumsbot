@@ -26,6 +26,9 @@ SCENT_WORDS = {
     "creamy": "кремовий", "synthetic": "синтетичний", "chypre": "шипровий",
     "fougere": "фужерний", "aromatic": "ароматичний", "musky": "мускусний",
     "ambery": "амбровий", "balsamic": "бальзамічний", "herbal": "трав'яний",
+    "fougère": "фужерний", "animal": "анімалістичний", "leather": "шкіряний",
+    "spicey": "пряний", "watery": "водний", "ozonic": "озоновий", "metallic": "металевий",
+    "salty": "солоний", "tobacco": "тютюновий", "boozy": "алкогольний", "soapy": "мильний",
 }
 
 
