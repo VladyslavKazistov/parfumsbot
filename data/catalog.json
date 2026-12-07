@@ -4531,5 +4531,665 @@
 "image": "https://media.parfumo.com/perfume_social/7d/7da534_white-noise-nook-hill_1200.jpg?format=jpg&quality=90",
 "pid": 402818,
 "posted": "2026-12-03"
+},
+"https://www.parfumo.com/Perfumes/elyon/lunar-first-edition": {
+"brand": "Elyon",
+"name": "Lunar - First Edition",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Лаванда",
+"Герань",
+"Green mandarin orange",
+"Рожевий перець",
+"Кориця",
+"Коріандр",
+"Green Guatemala cardamom",
+"Hedione HC®",
+"Жасмин самбак",
+"Фіалка",
+"Амброве дерево",
+"Амбретта",
+"Амброксан",
+"Canadian balsam fir",
+"Clearwood™",
+"Ладан",
+"Лабданум",
+"Пачулі",
+"Сандал",
+"Боби тонка",
+"Білий мускус"
+],
+"notes_en": [
+"Calabrian bergamot",
+"French lavender",
+"Geranium absolute",
+"Green mandarin orange",
+"Pink pepper",
+"Ceylonese cinnamon",
+"Coriander seed",
+"Green Guatemala cardamom",
+"Hedione HC®",
+"Jasmine sambac",
+"Violet",
+"Amberwood",
+"Ambrette",
+"Ambroxan",
+"Canadian balsam fir",
+"Clearwood™",
+"Frankincense",
+"Labdanum",
+"Patchouli",
+"Sandalwood",
+"Venezuelan tonka bean",
+"White musk"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/03/034d1c_lunar-first-edition-elyon_1200.jpg?format=jpg&quality=90",
+"pid": 402476,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/dar-sulaiman/al-arsh-alrsh": {
+"brand": "Dar Sulaiman",
+"name": "Al-Arsh",
+"tier": "інді",
+"notes": [
+"Burmese oud",
+"Шафран",
+"Спеції",
+"Чорниця",
+"Уд",
+"Малина",
+"Троянда",
+"Амбергріс",
+"Мускус",
+"Сандал",
+"Ветивер"
+],
+"notes_en": [
+"Burmese oud",
+"Saffron",
+"Spices",
+"Blueberry",
+"Cambodian oud",
+"Raspberry",
+"Rose",
+"Ambergris",
+"Deer musk",
+"Indonesian oud",
+"Sandalwood",
+"Vetiver"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/a4/a4b6d7_al-arsh-alrsh-dar-sulaiman_1200.jpg?format=jpg&quality=90",
+"pid": 402483,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/kinamic/attar-zayed": {
+"brand": "Kinamic",
+"name": "Attar Zayed",
+"tier": "інді",
+"notes": [
+"Троянда",
+"Герань",
+"Апельсиновий цвіт",
+"Шафран",
+"Burmese oud",
+"Ірис",
+"Амбра",
+"Амбергріс",
+"Уд",
+"Мирра",
+"Tibetan musk",
+"Ваніль"
+],
+"notes_en": [
+"Damask rose",
+"Geranium",
+"Orange blossom",
+"Saffron",
+"Burmese oud",
+"Iris",
+"Amber",
+"Ambergris",
+"Cambodian oud",
+"Myrrh",
+"Tibetan musk",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/58/58f5d2_attar-zayed-kinamic_1200.jpg?format=jpg&quality=90",
+"pid": 402489,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/solenne/villandry": {
+"brand": "Solenne",
+"name": "Villandry",
+"tier": "інді",
+"notes": [
+"Dew drop",
+"Ірис",
+"Mangrove honey",
+"Бузок",
+"Тубероза",
+"Wisteria",
+"Almond milk",
+"Buttercream",
+"Вершки"
+],
+"notes_en": [
+"Dew drop",
+"Iris",
+"Mangrove honey",
+"Lilac",
+"Tuberose",
+"Wisteria",
+"Almond milk",
+"Buttercream",
+"Cream"
+],
+"perfumers": [
+"Alysia VanDerHart"
+],
+"image": "https://media.parfumo.com/perfume_social/13/134d15_villandry-solenne_1200.jpg?format=jpg&quality=90",
+"pid": 402494,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/la-ree/heathcliff-s-desire": {
+"brand": "La Ree",
+"name": "Heathcliff's Desire",
+"tier": "інді",
+"notes": [
+"Ладан",
+"Уд",
+"Береза",
+"Малина",
+"Троянда",
+"Шафран",
+"Амброве дерево",
+"Бензоїн",
+"Герань"
+],
+"notes_en": [
+"Incense",
+"Oud",
+"Birch",
+"Raspberry",
+"Rose",
+"Saffron",
+"Amberwood",
+"Benzoin",
+"Geranium",
+"Incense"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/63/6317fa_heathcliff-s-desire-la-ree_1200.jpg?format=jpg&quality=90",
+"pid": 402496,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/la-ree/catherine-s-rose": {
+"brand": "La Ree",
+"name": "Catherine's Rose",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Рожевий перець",
+"Троянда",
+"Жасмин",
+"Амбра",
+"Ваніль"
+],
+"notes_en": [
+"Bergamot",
+"Pink pepper",
+"Bulgarian rose",
+"Egyptian jasmine",
+"Turkish rose",
+"Amber",
+"Bourbon vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/97/971fd1_catherine-s-rose-la-ree_1200.jpg?format=jpg&quality=90",
+"pid": 402497,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/a13/know-my-name": {
+"brand": "A13",
+"name": "Know My Name",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Чилі",
+"Кориця",
+"Чорний перець",
+"Листя інжиру",
+"Мускатний горіх",
+"Кедр",
+"Дубовий мох"
+],
+"notes_en": [
+"Bergamot",
+"Chili",
+"Cinnamon",
+"Black pepper",
+"Fig leaf",
+"Nutmeg",
+"Cedarwood",
+"Oakmoss"
+],
+"perfumers": [
+"Lorenzo Orlandi Berti"
+],
+"image": "https://media.parfumo.com/perfume_social/39/397250_know-my-name-a13_1200.jpg?format=jpg&quality=90",
+"pid": 402500,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/nuancielo/angels-lux-frost": {
+"brand": "Nuancielo",
+"name": "Angels Lux Frost",
+"tier": "інді",
+"notes": [
+"Альдегіди",
+"Бергамот",
+"Гіркий апельсин",
+"Грейпфрут",
+"Ice accord",
+"Лимон",
+"Мандарин",
+"Карамель",
+"Кориця",
+"Коньяк",
+"Кашемірове дерево",
+"Мирра",
+"Oak",
+"Сандал",
+"Боби тонка"
+],
+"notes_en": [
+"Aldehydes",
+"Bergamot",
+"Bitter orange",
+"Grapefruit",
+"Ice accord",
+"Italian lemon",
+"Mandarin orange",
+"Caramel",
+"Cinnamon",
+"Cognac",
+"Cashmere wood",
+"Myrrh",
+"Oak",
+"Sandalwood",
+"Tonka bean"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/ef/efb05c_angels-lux-frost-nuancielo_1200.jpg?format=jpg&quality=90",
+"pid": 402501,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/cranford/wild-breeze": {
+"brand": "Cranford",
+"name": "Wild Breeze",
+"tier": "інді",
+"notes": [
+"Кориця",
+"Шафран",
+"Жасмин",
+"Іланг-іланг",
+"Уд",
+"Замша",
+"Сандал",
+"Ладан",
+"Мускус",
+"Ваніль",
+"Тютюн"
+],
+"notes_en": [
+"Ceylonese cinnamon",
+"Saffron",
+"Jasmine",
+"Madagascan ylang-ylang",
+"Oud",
+"Suede",
+"Australian sandalwood",
+"Frankincense",
+"Musk",
+"Tahitian vanilla",
+"Tobacco"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/95/9547e3_wild-breeze-cranford_1200.jpg?format=jpg&quality=90",
+"pid": 402503,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/wasif-reza/nargis-d-osmanthus-attar": {
+"brand": "Wasif Reza",
+"name": "Nargis d'Osmanthus",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Блакитний лотос",
+"Троянда",
+"Жасмин",
+"Трояндова олія",
+"Afghan bunch-flowered narcissus CO2",
+"Боронія",
+"Чампака",
+"Chinese golden osmanthus absolute",
+"French white narcissus CO2",
+"Мед",
+"Безсмертник",
+"Корінь ірису",
+"Propolis",
+"Уд",
+"Амбергріс",
+"Мускус",
+"Цибетин",
+"Hainan oud",
+"Kyara oud",
+"Дубовий мох",
+"Siberian musk"
+],
+"notes_en": [
+"Bergamot",
+"Blue lotus",
+"Chinese rose",
+"French jasmine absolute",
+"May rose otto",
+"Night-blooming jasmine",
+"Afghan bunch-flowered narcissus CO2",
+"Boronia absolute",
+"Champaca",
+"Chinese golden osmanthus absolute",
+"French white narcissus CO2",
+"Honey",
+"Immortelle",
+"Jasmine",
+"Orris root",
+"Propolis",
+"Thai oud",
+"Ambergris",
+"Chinese musk",
+"Civet",
+"Hainan oud",
+"Kyara oud",
+"Oakmoss absolute",
+"Siberian musk"
+],
+"perfumers": [
+"Wasif Reza"
+],
+"image": "https://media.parfumo.com/perfume_social/68/68e2e3_nargis-d-osmanthus-attar-wasif-reza_1200.jpg?format=jpg&quality=90",
+"pid": 402504,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/the-dua-brand/lavender-pine-retreat": {
+"brand": "The Dua Brand",
+"name": "Lavender Pine Retreat",
+"tier": "інді",
+"notes": [
+"High altitude lavender",
+"Гірське повітря",
+"Pine needle",
+"Forest moss",
+"Herbaceous notes",
+"Wild flowers",
+"Деревні ноти",
+"Амбра",
+"Сосна",
+"Замша"
+],
+"notes_en": [
+"High altitude lavender",
+"Mountain air accord",
+"Pine needle",
+"Forest moss",
+"Herbaceous notes",
+"Wild flowers",
+"Woods",
+"Amber",
+"Pine",
+"Suede"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/b6/b6e060_lavender-pine-retreat-the-dua-brand_1200.jpg?format=jpg&quality=90",
+"pid": 402507,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/kitsch/lychee-cream": {
+"brand": "Kitsch",
+"name": "Lychee Cream",
+"tier": "інді",
+"notes": [
+"Фрезія",
+"Гібіскус",
+"Апельсиновий цвіт",
+"Сандал",
+"Мускус",
+"White cedarwood"
+],
+"notes_en": [
+"Freesia",
+"Hibiscus",
+"Orange blossom",
+"Sandalwood",
+"Musk",
+"White cedarwood"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/c0/c05392_lychee-cream-kitsch_1200.jpg?format=jpg&quality=90",
+"pid": 402514,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/the-dua-brand/cafe-caramelo": {
+"brand": "The Dua Brand",
+"name": "Café Caramelo",
+"tier": "інді",
+"notes": [
+"Карамель",
+"Roasted coffee",
+"Коричневий цукор",
+"Молоко",
+"Мускус",
+"Боби тонка",
+"Ваніль"
+],
+"notes_en": [
+"Caramel",
+"Roasted coffee",
+"Brown sugar",
+"Caramel",
+"Milk",
+"Musk",
+"Tonka bean",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/aa/aa465a_cafe-caramelo-the-dua-brand_1200.jpg?format=jpg&quality=90",
+"pid": 402515,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/kitsch/peach-boba": {
+"brand": "Kitsch",
+"name": "Peach Boba",
+"tier": "інді",
+"notes": [
+"Jasmine tea",
+"Персик",
+"Кокосове молоко"
+],
+"notes_en": [
+"Jasmine tea",
+"Peach",
+"Coconut milk"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/39/395e6c_peach-boba-kitsch_1200.jpg?format=jpg&quality=90",
+"pid": 402516,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/perfumers-journey/borderless": {
+"brand": "Perfumers' Journey",
+"name": "Borderless",
+"tier": "інді",
+"notes": [
+"Трави",
+"Jute",
+"Makrut lime",
+"Мускус",
+"Rice",
+"Rice husk"
+],
+"notes_en": [
+"Herbs",
+"Jute",
+"Makrut lime",
+"Musk",
+"Rice",
+"Rice husk"
+],
+"perfumers": [
+"Sakul Pawasuttikul"
+],
+"image": "https://media.parfumo.com/perfume_social/01/01da2b_borderless-perfumers-journey_1200.jpg?format=jpg&quality=90",
+"pid": 402517,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/ensar-oud/sultan-red-rose-pinoy": {
+"brand": "Ensar Oud",
+"name": "Sultan Red Rose: Pinoy",
+"tier": "інді",
+"notes": [
+"Трояндова олія",
+"Амбергріс",
+"Уд",
+"Кардамон",
+"Мускус",
+"Троянда",
+"Green mandarin orange",
+"Ладан",
+"Philippine oud",
+"Спеції"
+],
+"notes_en": [
+"Afghan rose otto",
+"Ambergris",
+"Cambodian oud",
+"Cardamom",
+"Deer musk",
+"French rose",
+"Green mandarin orange",
+"Omani frankincense",
+"Oud",
+"Persian rose otto",
+"Philippine oud",
+"Rose",
+"Spices"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/0e/0e0120_sultan-red-rose-pinoy-ensar-oud_1200.jpg?format=jpg&quality=90",
+"pid": 402522,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/oudcel/purple-stuff": {
+"brand": "Oudcel",
+"name": "Purple Stuff",
+"tier": "інді",
+"notes": [
+"Cough syrup",
+"Grape",
+"Зелене яблуко",
+"Jasmine otto",
+"Ананас",
+"Троянда",
+"Жасмин",
+"Lemonade",
+"Амбра",
+"Блакитний лотос",
+"Уд"
+],
+"notes_en": [
+"Cough syrup",
+"Grape",
+"Green apple",
+"Jasmine otto",
+"Pineapple",
+"Bulgarian rose",
+"Jasmine",
+"Lemonade",
+"Amber",
+"Blue lotus",
+"Thai oud"
+],
+"perfumers": [
+"Mick Mastin"
+],
+"image": "https://media.parfumo.com/perfume_social/ca/caa9f6_purple-stuff-oudcel_1200.jpg?format=jpg&quality=90",
+"pid": 402526,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/longtien/keo-bong-gon": {
+"brand": "Longtien",
+"name": "Kẹo Bông Gòn",
+"tier": "інді",
+"notes": [
+"Малина",
+"Strawberry candy",
+"Вершки",
+"Бензоїн",
+"Ваніль"
+],
+"notes_en": [
+"Raspberry",
+"Strawberry candy",
+"Cream",
+"Strawberry candy",
+"Benzoin",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/e7/e7841d_keo-bong-gon-longtien_1200.jpg?format=jpg&quality=90",
+"pid": 402540,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/longtien/ao-dai": {
+"brand": "Longtien",
+"name": "Áo Dài",
+"tier": "інді",
+"notes": [
+"Rice",
+"Мімоза",
+"Мускус",
+"Деревні ноти"
+],
+"notes_en": [
+"Rice",
+"Mimosa",
+"Musk",
+"Woods"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/6f/6fcc6f_ao-dai-longtien_1200.jpg?format=jpg&quality=90",
+"pid": 402541,
+"posted": "2026-12-07"
+},
+"https://www.parfumo.com/Perfumes/longtien/banh-mi-cham-sua": {
+"brand": "Longtien",
+"name": "Bánh Mì Chấm Sữa",
+"tier": "інді",
+"notes": [
+"Молоко",
+"Карамель",
+"Toast"
+],
+"notes_en": [
+"Milk",
+"Caramel",
+"Toast"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/ab/abda28_banh-mi-cham-sua-longtien_1200.jpg?format=jpg&quality=90",
+"pid": 402542,
+"posted": "2026-12-07"
 }
 }
