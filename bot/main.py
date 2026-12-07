@@ -39,16 +39,9 @@ def save_state(state: dict) -> None:
     STATE_PATH.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
 
-def collect(session, state: dict, min_year: int, since_days: int | None):
-    """Збирає нові аромати (від старших до новіших) і оновлює last_pid/pending."""
-    today = dt.date.today()
-    posted = set(state["posted"])
-    last_pid = state.get("last_pid") or 0
-    cutoff = today - dt.timedelta(days=since_days) if since_days else None
-    if not cutoff and not last_pid:
-        cutoff = today - dt.timedelta(days=1)  # перший запуск без історії
-    found, max_pid, old_streak = [], last_pid, 0
-
+def _scan(session, state, posted, cutoff, last_pid, min_year, today, found, scanned):
+    """Проходить нещодавно додані на Parfumo, поки не дійде до вже переглянутих."""
+    old_streak = 0
     for url in parfumo.recent_urls(session):
         if url in posted:
             continue
@@ -65,7 +58,7 @@ def collect(session, state: dict, min_year: int, since_days: int | None):
             old_streak = 0
         elif p.pid and p.pid <= last_pid:
             break  # дійшли до вже переглянутих
-        max_pid = max(max_pid, p.pid)
+        scanned.append(p.pid)
         if (p.year or 0) < min_year:
             continue
         if not p.image:
@@ -73,6 +66,26 @@ def collect(session, state: dict, min_year: int, since_days: int | None):
             print(f"[wait] без фото поки що: {p.brand} — {p.name}")
             continue
         found.append(p)
+
+
+def collect(session, state: dict, min_year: int, since_days: int | None):
+    """Збирає нові аромати (від старших до новіших) і оновлює last_pid/pending."""
+    today = dt.date.today()
+    posted = set(state["posted"])
+    last_pid = state.get("last_pid") or 0
+    cutoff = today - dt.timedelta(days=since_days) if since_days else None
+    if not cutoff and not last_pid:
+        cutoff = today - dt.timedelta(days=1)  # перший запуск без історії
+    found, max_pid, scanned = [], last_pid, []
+    complete = True
+
+    try:
+        _scan(session, state, posted, cutoff, last_pid, min_year, today, found, scanned)
+    except parfumo.Incomplete as e:
+        # Публікуємо те, що встигли зібрати, але last_pid не зсуваємо:
+        # наступний запуск догляне решту (опубліковані пропустить за списком posted).
+        print(f"::warning::Parfumo обмежив запити, список новинок неповний ({e}).")
+        complete = False
 
     # Ті, що раніше були без фото: перевіряємо до 7 днів.
     for url, first in list(state["pending"].items()):
@@ -82,12 +95,16 @@ def collect(session, state: dict, min_year: int, since_days: int | None):
         if (today - dt.date.fromisoformat(first)).days > 7:
             state["pending"].pop(url, None)
             continue
-        p = parfumo.fetch(session, url)
+        try:
+            p = parfumo.fetch(session, url)
+        except parfumo.Incomplete:
+            break  # повернемося наступного разу
         if p and p.image and (p.year or 0) >= min_year:
             state["pending"].pop(url, None)
             found.append(p)
 
-    state["last_pid"] = max_pid
+    if complete:
+        state["last_pid"] = max(max_pid, *scanned) if scanned else max_pid
     found.sort(key=lambda p: p.pid)  # у каналі від старших до новіших
     return found
 
