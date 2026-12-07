@@ -44,10 +44,29 @@ class Perfume:
     similar: list[str] = field(default_factory=list)  # схожі за голосами спільноти Parfumo
 
 
+class Incomplete(Exception):
+    """Parfumo перестав віддавати сторінки списку (ліміт запитів)."""
+
+
 def _get(session: requests.Session, url: str) -> str:
-    resp = session.get(url, headers=HEADERS, timeout=30)
-    resp.raise_for_status()
-    return resp.text
+    """GET з паузою між запитами й повторами, коли Parfumo тимчасово блокує (403/429/5xx)."""
+    for attempt in range(4):
+        time.sleep(1)  # не засипаємо сайт запитами, інакше він відповідає 403
+        try:
+            resp = session.get(url, headers=HEADERS, timeout=30)
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt == 3:
+                raise
+        else:
+            if resp.status_code not in (403, 429) and resp.status_code < 500:
+                resp.raise_for_status()
+                return resp.text
+            if attempt == 3:
+                resp.raise_for_status()
+        wait = 30 * 2 ** attempt
+        print(f"[parfumo] тимчасово недоступно, повтор через {wait} с: {url}")
+        time.sleep(wait)
+    raise AssertionError("unreachable")
 
 
 def _list_urls(session: requests.Session, url: str) -> list[str]:
@@ -145,18 +164,26 @@ def recent_urls(session: requests.Session):
     """Нещодавно додані аромати, від найновіших до старіших, сторінка за сторінкою."""
     seen: set[str] = set()
     for page in range(1, MAX_PAGES + 1):
-        urls = [u for u in _list_urls(session, RECENT_URL.format(page=page)) if u not in seen]
+        try:
+            listed = _list_urls(session, RECENT_URL.format(page=page))
+        except requests.RequestException as e:
+            raise Incomplete(f"сторінка {page}: {e}") from e
+        urls = [u for u in listed if u not in seen]
         if not urls:
             return
         for u in urls:
             seen.add(u)
             yield u
-        time.sleep(1)
 
 
 def fetch(session: requests.Session, url: str) -> Perfume | None:
     try:
         return parse_perfume(_get(session, url), url)
+    except requests.HTTPError as e:
+        if e.response is not None and e.response.status_code in (403, 429):
+            raise Incomplete(f"{url}: {e}") from e  # блокує нас: далі марно
+        print(f"[parfumo] пропускаю {url}: {e}")
+        return None
     except requests.RequestException as e:
         print(f"[parfumo] пропускаю {url}: {e}")
         return None
@@ -166,7 +193,11 @@ def popularity_ranks(session: requests.Session, year: int, pages: int = 10) -> d
     """Місце аромату в рейтингу популярності року (1 = найпопулярніший)."""
     ranks: dict[str, int] = {}
     for page in range(1, pages + 1):
-        for u in _list_urls(session, f"{BASE}/Release_Years/{year}?o=nr_desc&current_page={page}"):
+        try:
+            listed = _list_urls(session, f"{BASE}/Release_Years/{year}?o=nr_desc&current_page={page}")
+        except requests.RequestException as e:
+            print(f"::warning::Parfumo: рейтинг популярності неповний ({e})")
+            break
+        for u in listed:
             ranks.setdefault(u, len(ranks) + 1)
-        time.sleep(1)
     return ranks
