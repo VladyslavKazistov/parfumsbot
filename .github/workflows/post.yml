@@ -2,9 +2,11 @@ name: Публікація новинок
 
 on:
   schedule:
-    # 11:00 за Києвом. GitHub знає лише UTC, тому два запуски (08:00 і 09:00 UTC),
-    # а крок нижче пропускає той, що не припадає на 11-ту годину (літній/зимовий час).
-    - cron: "0 8,9 * * *"
+    # Ціль: 11:00 за Києвом. GitHub знає лише UTC і під навантаженням запускає
+    # розклад із запізненням на години або пропускає його, особливо рівно о :00.
+    # Тому пробуємо щогодини о :17 з 08 до 20 UTC, а крок нижче публікує
+    # перший запуск після 11:00 за Києвом і пропускає решту того ж дня.
+    - cron: "17 8-20 * * *"
   workflow_dispatch:
     inputs:
       since_days:
@@ -29,14 +31,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
-      - name: Перевірити, що зараз 11-та за Києвом
+      - uses: actions/checkout@v4
+      - name: Чи вже була публікація сьогодні після 11:00 за Києвом
         id: time
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Europe/Kyiv date +%H)" != "11" ]; then
+          today="$(TZ=Europe/Kyiv date +%F)"
+          hour="$(TZ=Europe/Kyiv date +%H)"
+          last="$(cat data/last_run.txt 2>/dev/null || true)"
+          echo "Київ: $today $hour:xx, остання публікація: ${last:-ніколи}"
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$hour" -lt 11 ] || [ "$last" = "$today" ]; }; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
-      - if: steps.time.outputs.skip != 'true'
-        uses: actions/checkout@v4
       - if: steps.time.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
@@ -59,6 +64,7 @@ jobs:
         run: |
           git config user.name "parfumsbot"
           git config user.email "parfumsbot@users.noreply.github.com"
+          TZ=Europe/Kyiv date +%F > data/last_run.txt
           git add data/
           git diff --cached --quiet || git commit -m "Оновлено список опублікованих"
           git pull --rebase origin main
