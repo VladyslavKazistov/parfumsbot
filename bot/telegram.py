@@ -24,9 +24,22 @@ def normalize_channel(value: str) -> str:
     return "@" + v
 
 
+def _post(url: str, **kwargs) -> requests.Response:
+    """POST із повторами при обриві з'єднання чи тайм-ауті (Telegram іноді скидає з'єднання)."""
+    for attempt in range(5):
+        try:
+            return requests.post(url, **kwargs)
+        except (requests.ConnectionError, requests.Timeout) as e:
+            if attempt == 4:
+                raise
+            wait = 5 * 2 ** attempt
+            print(f"[retry] мережа: {e.__class__.__name__}, повтор через {wait} с")
+            time.sleep(wait)
+
+
 def send_photo(token: str, chat_id: str, photo_url: str, caption: str) -> None:
     for _ in range(3):
-        resp = requests.post(
+        resp = _post(
             API.format(token=token, method="sendPhoto"),
             data={"chat_id": chat_id, "photo": photo_url, "caption": caption, "parse_mode": "HTML"},
             timeout=60,
@@ -57,7 +70,7 @@ def diagnose(token: str, chat_id: str) -> None:
 
 def _call(token: str, method: str, payload: dict) -> dict:
     for _ in range(3):
-        resp = requests.post(API.format(token=token, method=method), json=payload, timeout=60)
+        resp = _post(API.format(token=token, method=method), json=payload, timeout=60)
         data = resp.json()
         if resp.status_code != 429:
             break

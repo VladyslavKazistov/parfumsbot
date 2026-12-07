@@ -50,6 +50,7 @@ jobs:
       - if: steps.time.outputs.skip != 'true'
         run: pip install -r requirements.txt
       - name: Знайти та опублікувати новинки
+        id: publish
         if: steps.time.outputs.skip != 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -60,11 +61,17 @@ jobs:
           MAX_POSTS: ${{ inputs.max_posts || '200' }}
         run: python -m bot.main
       - name: Зберегти стан
-        if: steps.time.outputs.skip != 'true'
+        # always(): навіть якщо публікація впала посередині, зберігаємо, що вже
+        # опубліковано, інакше наступний запуск продублює ці пости.
+        if: always() && steps.time.outputs.skip != 'true'
         run: |
           git config user.name "parfumsbot"
           git config user.email "parfumsbot@users.noreply.github.com"
-          TZ=Europe/Kyiv date +%F > data/last_run.txt
+          # Позначку дня ставимо лише після успішної публікації: якщо впало,
+          # наступний щогодинний запуск спробує ще раз.
+          if [ "${{ steps.publish.outcome }}" = "success" ]; then
+            TZ=Europe/Kyiv date +%F > data/last_run.txt
+          fi
           git add data/
           git diff --cached --quiet || git commit -m "Оновлено список опублікованих"
           git pull --rebase origin main
