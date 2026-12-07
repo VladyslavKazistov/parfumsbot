@@ -235,6 +235,9 @@ def main() -> int:
     if len(items) > args.max_posts:
         print(f"::warning::Новинок {len(items)}, беру перші {args.max_posts}.")
         items = items[: args.max_posts]
+        # Решта не має загубитися: наступний запуск почне одразу після останнього взятого.
+        if items:
+            state["last_pid"] = items[-1].pid
 
     detailed, digest = [], []
     for p in items:
