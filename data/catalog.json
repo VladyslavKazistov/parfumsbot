@@ -27710,5 +27710,20 @@
 "image": "https://media.parfumo.com/perfume_social/5a/5af2a0_agharta-agaruta-apfr_1200.jpg?format=jpg&quality=90",
 "pid": 404361,
 "posted": "2026-12-19"
+},
+"https://www.parfumo.com/Perfumes/mesoud/shahanshah": {
+"brand": "mesOud",
+"name": "Shahanshah",
+"tier": "інді",
+"notes": [
+"Papua oud"
+],
+"notes_en": [
+"Papua oud"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/51/51bcb5_shahanshah-mesoud_1200.jpg?format=jpg&quality=90",
+"pid": 404379,
+"posted": "2026-12-20"
 }
 }
