@@ -864,9 +864,42 @@
   "https://www.parfumo.com/Perfumes/ogliari/narcosis",
   "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-precieux-ii",
   "https://www.parfumo.com/Perfumes/assaf/hook-blue",
-  "https://www.parfumo.com/Perfumes/touche/anytime"
+  "https://www.parfumo.com/Perfumes/touche/anytime",
+  "https://www.parfumo.com/Perfumes/portals-parfums/powder",
+  "https://www.parfumo.com/Perfumes/portals-parfums/pluto",
+  "https://www.parfumo.com/Perfumes/l-horloge-de-flore/a-six-pieds-sous-terre",
+  "https://www.parfumo.com/Perfumes/HM/midtown-pulse",
+  "https://www.parfumo.com/Perfumes/HM/premiere-night",
+  "https://www.parfumo.com/Perfumes/elysio-parfums/kaikias",
+  "https://www.parfumo.com/Perfumes/sapphire-studios/hex",
+  "https://www.parfumo.com/Perfumes/sapphire-studios/rite",
+  "https://www.parfumo.com/Perfumes/sapphire-studios/xxvii",
+  "https://www.parfumo.com/Perfumes/Victorio__Lucchino/no14-frescor-antartico",
+  "https://www.parfumo.com/Perfumes/najmi-parfums/n-6-jardin-du-levant",
+  "https://www.parfumo.com/Perfumes/noles/noles-14-elixir",
+  "https://www.parfumo.com/Perfumes/jean-marc-paris/rodeo-honey",
+  "https://www.parfumo.com/Perfumes/joboa/woman-of-the-future",
+  "https://www.parfumo.com/Perfumes/joboa/white-truffle",
+  "https://www.parfumo.com/Perfumes/joboa/sabbatical",
+  "https://www.parfumo.com/Perfumes/the-dua-brand/misty-lily-of-smoky-cedar",
+  "https://www.parfumo.com/Perfumes/the-dua-brand/floral-desire",
+  "https://www.parfumo.com/Perfumes/the-dua-brand/rice-milk-matcha-tea",
+  "https://www.parfumo.com/Perfumes/melloculab/gold-pomander",
+  "https://www.parfumo.com/Perfumes/volare/roar",
+  "https://www.parfumo.com/Perfumes/volare/leo",
+  "https://www.parfumo.com/Perfumes/Floral_Street/arizona-bloom-solid-perfume",
+  "https://www.parfumo.com/Perfumes/the-dua-brand/palms-of-prestige-219",
+  "https://www.parfumo.com/Perfumes/the-dua-brand/devotion-of-pear",
+  "https://www.parfumo.com/Perfumes/house-of-ain/the-little-prince",
+  "https://www.parfumo.com/Perfumes/takeoff-fragrance/munich",
+  "https://www.parfumo.com/Perfumes/squishmallows-fragrances/pink-possibilities-sweet-bouquet",
+  "https://www.parfumo.com/Perfumes/takeoff-fragrance/konigsallee",
+  "https://www.parfumo.com/Perfumes/volare/wild",
+  "https://www.parfumo.com/Perfumes/volare/scarface",
+  "https://www.parfumo.com/Perfumes/oudique/l-eternal",
+  "https://www.parfumo.com/Perfumes/Zara/cocoa-sunset-perfume-balm"
  ],
- "last_pid": 404476,
+ "last_pid": 404510,
  "pending": {
   "https://www.parfumo.com/Perfumes/hex-mundi/crimson-thread": "2026-12-16",
   "https://www.parfumo.com/Perfumes/forward/whispers-of-the-rodent": "2026-12-16",
@@ -882,22 +915,6 @@
   "https://www.parfumo.com/Perfumes/gnosis/pneuma": "2026-12-18",
   "https://www.parfumo.com/Perfumes/Black_Phoenix_Alchemy_Lab/a-bandage-of-black-velvet": "2026-12-19",
   "https://www.parfumo.com/Perfumes/Black_Phoenix_Alchemy_Lab/pumpkin-spice-cheesesteak": "2026-12-19",
-  "https://www.parfumo.com/Perfumes/joboa/sabbatical": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/joboa/white-truffle": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/joboa/woman-of-the-future": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/jean-marc-paris/rodeo-honey": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/noles/noles-14-elixir": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/najmi-parfums/n-6-jardin-du-levant": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/Victorio__Lucchino/no14-frescor-antartico": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/sapphire-studios/xxvii": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/sapphire-studios/rite": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/sapphire-studios/hex": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/elysio-parfums/kaikias": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/HM/premiere-night": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/HM/midtown-pulse": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/l-horloge-de-flore/a-six-pieds-sous-terre": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/portals-parfums/pluto": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/portals-parfums/powder": "2026-12-20",
   "https://www.parfumo.com/Perfumes/spiteful-august/bohemia": "2026-12-20",
   "https://www.parfumo.com/Perfumes/spiteful-august/carda": "2026-12-20",
   "https://www.parfumo.com/Perfumes/valence/where-the-bells-grow": "2026-12-20",
@@ -909,7 +926,16 @@
   "https://www.parfumo.com/Perfumes/dullberg-konzentra/rain-on-liwa": "2026-12-21",
   "https://www.parfumo.com/Perfumes/house-of-auronyx/i-oui": "2026-12-21",
   "https://www.parfumo.com/Perfumes/herb/elan-blanc": "2026-12-21",
-  "https://www.parfumo.com/Perfumes/herb/moda-noir": "2026-12-21"
+  "https://www.parfumo.com/Perfumes/herb/moda-noir": "2026-12-21",
+  "https://www.parfumo.com/Perfumes/volare/sugar-rose": "2026-12-22",
+  "https://www.parfumo.com/Perfumes/volare/rouge-rose": "2026-12-22",
+  "https://www.parfumo.com/Perfumes/volare/violet-rose": "2026-12-22",
+  "https://www.parfumo.com/Perfumes/kst-scent/persimmon-bingsu": "2026-12-22",
+  "https://www.parfumo.com/Perfumes/benamor/jacaranda-parfum": "2026-12-22",
+  "https://www.parfumo.com/Perfumes/29apostrophe/cherry-on-cream-cheli-on-keulim": "2026-12-22",
+  "https://www.parfumo.com/Perfumes/volare/golden-rose": "2026-12-22",
+  "https://www.parfumo.com/Perfumes/Astrid_Perfume/kitten": "2026-12-22",
+  "https://www.parfumo.com/Perfumes/kamsari/theleme": "2026-12-22"
  },
  "weekly": [
   {
@@ -1128,6 +1154,237 @@
    "name": "Anytime",
    "tier_tag": "інді",
    "image": "https://media.parfumo.com/perfume_social/97/9710aa_anytime-touche_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/portals-parfums/powder",
+   "brand": "Portals Parfums",
+   "name": "Powder",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/d0/d00782_powder-portals-parfums_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/portals-parfums/pluto",
+   "brand": "Portals Parfums",
+   "name": "Pluto",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/af/af529c_pluto-portals-parfums_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/l-horloge-de-flore/a-six-pieds-sous-terre",
+   "brand": "L'Horloge de Flore",
+   "name": "À Six Pieds Sous Terre",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/9e/9e5339_a-six-pieds-sous-terre-l-horloge-de-flore_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/HM/midtown-pulse",
+   "brand": "H&M",
+   "name": "Midtown Pulse",
+   "tier_tag": "масмаркет",
+   "image": "https://media.parfumo.com/perfume_social/94/94f199_midtown-pulse-h-m_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/HM/premiere-night",
+   "brand": "H&M",
+   "name": "Premiere Night",
+   "tier_tag": "масмаркет",
+   "image": "https://media.parfumo.com/perfume_social/34/34355b_premiere-night-h-m_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/elysio-parfums/kaikias",
+   "brand": "Elysio Parfums",
+   "name": "Kaikias",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/b1/b19037_kaikias-elysio-parfums_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/sapphire-studios/hex",
+   "brand": "Sapphire Studios",
+   "name": "Hex",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/ab/ab4f86_hex-sapphire-studios_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/sapphire-studios/rite",
+   "brand": "Sapphire Studios",
+   "name": "Rite",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/92/9262bd_rite-sapphire-studios_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/sapphire-studios/xxvii",
+   "brand": "Sapphire Studios",
+   "name": "XXVII",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/c0/c0b58e_xxvii-sapphire-studios_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/Victorio__Lucchino/no14-frescor-antartico",
+   "brand": "Victorio & Lucchino",
+   "name": "Nº14 Frescor Antártico",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/56/56d1fc_no14-frescor-antartico-victorio-lucchino_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/najmi-parfums/n-6-jardin-du-levant",
+   "brand": "Najmi Parfums",
+   "name": "N°6 Jardin du Levant",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/49/494f85_n-6-jardin-du-levant-najmi-parfums_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/noles/noles-14-elixir",
+   "brand": "Noles",
+   "name": "Noles 14 Elixir",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/3e/3e5cab_noles-14-elixir-noles_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/jean-marc-paris/rodeo-honey",
+   "brand": "Jean Marc Paris",
+   "name": "Rodeo Honey",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/2c/2c63ca_rodeo-honey-jean-marc-paris_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/joboa/woman-of-the-future",
+   "brand": "JOBOA Paris",
+   "name": "Woman of the Future",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/81/819fd5_woman-of-the-future-joboa_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/joboa/white-truffle",
+   "brand": "JOBOA Paris",
+   "name": "White Truffle",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/8a/8abe1d_white-truffle-joboa_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/joboa/sabbatical",
+   "brand": "JOBOA Paris",
+   "name": "Sabbatical",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/b7/b70813_sabbatical-joboa_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-dua-brand/misty-lily-of-smoky-cedar",
+   "brand": "The Dua Brand",
+   "name": "Misty Lily of Smoky Cedar",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/21/213571_misty-lily-of-smoky-cedar-the-dua-brand_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-dua-brand/floral-desire",
+   "brand": "The Dua Brand",
+   "name": "Floral Desire",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/50/50e496_floral-desire-the-dua-brand_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-dua-brand/rice-milk-matcha-tea",
+   "brand": "The Dua Brand",
+   "name": "Rice Milk & Matcha Tea",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/af/af1399_rice-milk-matcha-tea-the-dua-brand_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/melloculab/gold-pomander",
+   "brand": "Melloculab",
+   "name": "Gold Pomander",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/41/4166ef_gold-pomander-melloculab_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/volare/roar",
+   "brand": "Volaré",
+   "name": "Roar",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/b4/b46b15_roar-volare_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/volare/leo",
+   "brand": "Volaré",
+   "name": "Leo",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/b3/b3264e_leo-volare_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/Floral_Street/arizona-bloom-solid-perfume",
+   "brand": "Floral Street",
+   "name": "Arizona Bloom",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/8b/8b1546_arizona-bloom-solid-perfume-floral-street_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-dua-brand/palms-of-prestige-219",
+   "brand": "The Dua Brand",
+   "name": "Palms of Prestige 219",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/bb/bb2260_palms-of-prestige-219-the-dua-brand_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-dua-brand/devotion-of-pear",
+   "brand": "The Dua Brand",
+   "name": "Devotion of Pear",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/d3/d38e87_devotion-of-pear-the-dua-brand_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/house-of-ain/the-little-prince",
+   "brand": "House of Ain",
+   "name": "The Little Prince",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/93/93c07b_the-little-prince-house-of-ain_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/takeoff-fragrance/munich",
+   "brand": "Takeoff Fragrance",
+   "name": "Munich",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/d0/d0c3fa_munich-takeoff-fragrance_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/squishmallows-fragrances/pink-possibilities-sweet-bouquet",
+   "brand": "Squishmallows Fragrances",
+   "name": "Pink Possibilities Sweet Bouquet",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/d0/d090ad_pink-possibilities-sweet-bouquet-squishmallows-fragrances_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/takeoff-fragrance/konigsallee",
+   "brand": "Takeoff Fragrance",
+   "name": "Königsallee",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/51/512425_konigsallee-takeoff-fragrance_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/volare/wild",
+   "brand": "Volaré",
+   "name": "Wild",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/ad/adf235_wild-volare_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/volare/scarface",
+   "brand": "Volaré",
+   "name": "Scarface",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/96/963b08_scarface-volare_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/oudique/l-eternal",
+   "brand": "Oudique",
+   "name": "L'Eternal",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/51/51f36f_l-eternal-oudique_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/Zara/cocoa-sunset-perfume-balm",
+   "brand": "Zara",
+   "name": "Cocoa Sunset",
+   "tier_tag": "масмаркет",
+   "image": "https://media.parfumo.com/perfume_social/27/271ef5_cocoa-sunset-perfume-balm-zara_1200.jpg?format=jpg&quality=90"
   }
  ]
 }
