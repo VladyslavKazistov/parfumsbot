@@ -897,9 +897,23 @@
   "https://www.parfumo.com/Perfumes/volare/wild",
   "https://www.parfumo.com/Perfumes/volare/scarface",
   "https://www.parfumo.com/Perfumes/oudique/l-eternal",
-  "https://www.parfumo.com/Perfumes/Zara/cocoa-sunset-perfume-balm"
+  "https://www.parfumo.com/Perfumes/Zara/cocoa-sunset-perfume-balm",
+  "https://www.parfumo.com/Perfumes/Guerlain/l-homme-ideal-vert-d-amande",
+  "https://www.parfumo.com/Perfumes/Korloff/magnetik",
+  "https://www.parfumo.com/Perfumes/takeoff-fragrance/melbourne",
+  "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/jazzab-elixir",
+  "https://www.parfumo.com/Perfumes/assaf/blue-elixir",
+  "https://www.parfumo.com/Perfumes/oudique/ecstasy",
+  "https://www.parfumo.com/Perfumes/Black_Phoenix_Alchemy_Lab/snowy-morocco",
+  "https://www.parfumo.com/Perfumes/Black_Phoenix_Alchemy_Lab/snowy-london",
+  "https://www.parfumo.com/Perfumes/Black_Phoenix_Alchemy_Lab/lavender-hearth",
+  "https://www.parfumo.com/Perfumes/Black_Phoenix_Alchemy_Lab/snowed-in-coffee-shop",
+  "https://www.parfumo.com/Perfumes/trivani/achiever-iii",
+  "https://www.parfumo.com/Perfumes/trivani/helper-ii",
+  "https://www.parfumo.com/Perfumes/trivani/perfectionist-i",
+  "https://www.parfumo.com/Perfumes/folkwinds/maligne-galia"
  ],
- "last_pid": 404510,
+ "last_pid": 404546,
  "pending": {
   "https://www.parfumo.com/Perfumes/hex-mundi/crimson-thread": "2026-12-16",
   "https://www.parfumo.com/Perfumes/forward/whispers-of-the-rodent": "2026-12-16",
@@ -919,8 +933,6 @@
   "https://www.parfumo.com/Perfumes/spiteful-august/carda": "2026-12-20",
   "https://www.parfumo.com/Perfumes/valence/where-the-bells-grow": "2026-12-20",
   "https://www.parfumo.com/Perfumes/valence/fireside-reserve": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/Korloff/magnetik": "2026-12-20",
-  "https://www.parfumo.com/Perfumes/Guerlain/l-homme-ideal-vert-d-amande": "2026-12-20",
   "https://www.parfumo.com/Perfumes/valence/torchwood": "2026-12-21",
   "https://www.parfumo.com/Perfumes/valence/journal": "2026-12-21",
   "https://www.parfumo.com/Perfumes/dullberg-konzentra/rain-on-liwa": "2026-12-21",
@@ -935,7 +947,14 @@
   "https://www.parfumo.com/Perfumes/29apostrophe/cherry-on-cream-cheli-on-keulim": "2026-12-22",
   "https://www.parfumo.com/Perfumes/volare/golden-rose": "2026-12-22",
   "https://www.parfumo.com/Perfumes/Astrid_Perfume/kitten": "2026-12-22",
-  "https://www.parfumo.com/Perfumes/kamsari/theleme": "2026-12-22"
+  "https://www.parfumo.com/Perfumes/kamsari/theleme": "2026-12-22",
+  "https://www.parfumo.com/Perfumes/house-of-auronyx/ii-auranos": "2026-12-23",
+  "https://www.parfumo.com/Perfumes/eser/rosaline": "2026-12-23",
+  "https://www.parfumo.com/Perfumes/house-of-heartistry/sandalver-oud-champa": "2026-12-23",
+  "https://www.parfumo.com/Perfumes/kamsari/orans": "2026-12-23",
+  "https://www.parfumo.com/Perfumes/mirisanno/club-oud": "2026-12-23",
+  "https://www.parfumo.com/Perfumes/Medicine/kuszenie": "2026-12-23",
+  "https://www.parfumo.com/Perfumes/nook-hill/chill": "2026-12-23"
  },
  "weekly": [
   {
@@ -1385,6 +1404,90 @@
    "name": "Cocoa Sunset",
    "tier_tag": "масмаркет",
    "image": "https://media.parfumo.com/perfume_social/27/271ef5_cocoa-sunset-perfume-balm-zara_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/Korloff/magnetik",
+   "brand": "Korloff",
+   "name": "Magnetik",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/8d/8dbb38_magnetik-korloff_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/takeoff-fragrance/melbourne",
+   "brand": "Takeoff Fragrance",
+   "name": "Melbourne",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfumes/fe/fe1587_melbourne-takeoff-fragrance_1200.jpg?width=720&aspect_ratio=1:1"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/assaf/blue-elixir",
+   "brand": "Assaf",
+   "name": "Blue Elixir",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/36/36be8e_blue-elixir-assaf_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/oudique/ecstasy",
+   "brand": "Oudique",
+   "name": "Ecstasy",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/15/15b2d7_ecstasy-oudique_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/Black_Phoenix_Alchemy_Lab/snowy-morocco",
+   "brand": "Black Phoenix Alchemy Lab",
+   "name": "Snowy Morocco",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/39/397daa_snowy-morocco-black-phoenix-alchemy-lab_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/Black_Phoenix_Alchemy_Lab/snowy-london",
+   "brand": "Black Phoenix Alchemy Lab",
+   "name": "Snowy London",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/60/60b19b_snowy-london-black-phoenix-alchemy-lab_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/Black_Phoenix_Alchemy_Lab/lavender-hearth",
+   "brand": "Black Phoenix Alchemy Lab",
+   "name": "Lavender Hearth",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/b5/b5e601_lavender-hearth-black-phoenix-alchemy-lab_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/Black_Phoenix_Alchemy_Lab/snowed-in-coffee-shop",
+   "brand": "Black Phoenix Alchemy Lab",
+   "name": "Snowed-In Coffee Shop",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/a8/a87c31_snowed-in-coffee-shop-black-phoenix-alchemy-lab_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/trivani/achiever-iii",
+   "brand": "Trivani",
+   "name": "Achiever III",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfumes/5a/5a7471_achiever-iii-trivani_1200.jpg?width=720&aspect_ratio=1:1"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/trivani/helper-ii",
+   "brand": "Trivani",
+   "name": "Helper II",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfumes/8e/8e96c1_helper-ii-trivani_1200.jpg?width=720&aspect_ratio=1:1"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/trivani/perfectionist-i",
+   "brand": "Trivani",
+   "name": "Perfectionist I",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfumes/75/75304b_perfectionist-i-trivani_1200.jpg?width=720&aspect_ratio=1:1"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/folkwinds/maligne-galia",
+   "brand": "Folkwinds",
+   "name": "Maligne Galia",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfumes/1f/1faeee_maligne-galia-folkwinds_1200.jpg?width=720&aspect_ratio=1:1"
   }
  ]
 }
