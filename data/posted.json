@@ -911,17 +911,528 @@
   "https://www.parfumo.com/Perfumes/trivani/achiever-iii",
   "https://www.parfumo.com/Perfumes/trivani/helper-ii",
   "https://www.parfumo.com/Perfumes/trivani/perfectionist-i",
-  "https://www.parfumo.com/Perfumes/folkwinds/maligne-galia"
+  "https://www.parfumo.com/Perfumes/folkwinds/maligne-galia",
+  "https://www.parfumo.com/Perfumes/the-dua-brand/cognac-reverie",
+  "https://www.parfumo.com/Perfumes/Guerlain/l-heure-bleue-2026-brume-cheveux",
+  "https://www.parfumo.com/Perfumes/aura-moniker/delilah",
+  "https://www.parfumo.com/Perfumes/aura-moniker/sophia-eliana",
+  "https://www.parfumo.com/Perfumes/aura-moniker/celine",
+  "https://www.parfumo.com/Perfumes/aura-moniker/zoe",
+  "https://www.parfumo.com/Perfumes/aura-moniker/sophia",
+  "https://www.parfumo.com/Perfumes/aura-moniker/enzo",
+  "https://www.parfumo.com/Perfumes/aura-moniker/ryan",
+  "https://www.parfumo.com/Perfumes/aura-moniker/trevor",
+  "https://www.parfumo.com/Perfumes/aura-moniker/gordon",
+  "https://www.parfumo.com/Perfumes/aura-moniker/jocelyn",
+  "https://www.parfumo.com/Perfumes/aura-moniker/estelle",
+  "https://www.parfumo.com/Perfumes/aura-moniker/nadia",
+  "https://www.parfumo.com/Perfumes/the-social-alchemy/e-elemi",
+  "https://www.parfumo.com/Perfumes/the-social-alchemy/d-damascone",
+  "https://www.parfumo.com/Perfumes/the-social-alchemy/c-cacao",
+  "https://www.parfumo.com/Perfumes/the-social-alchemy/b-bergamota",
+  "https://www.parfumo.com/Perfumes/revuele/warm-tuberose-charm",
+  "https://www.parfumo.com/Perfumes/revuele/amber-pistachio-haze",
+  "https://www.parfumo.com/Perfumes/revuele/lush-jasmine-muse",
+  "https://www.parfumo.com/Perfumes/hajri/tubereuse-msk-alrwm",
+  "https://www.parfumo.com/Perfumes/yadiy-hadini/vert-noir",
+  "https://www.parfumo.com/Perfumes/lost-tribe/dirty-soda-v2",
+  "https://www.parfumo.com/Perfumes/vq/sunny-vanilla",
+  "https://www.parfumo.com/Perfumes/vq/beach-blossom",
+  "https://www.parfumo.com/Perfumes/vq/island-breeze",
+  "https://www.parfumo.com/Perfumes/lost-tribe/dirty-soda-creme",
+  "https://www.parfumo.com/Perfumes/mobius/ophelia",
+  "https://www.parfumo.com/Perfumes/lost-tribe/dirty-soda-purp",
+  "https://www.parfumo.com/Perfumes/the-dua-brand/desert-chai-night",
+  "https://www.parfumo.com/Perfumes/apegiano/amir-12",
+  "https://www.parfumo.com/Perfumes/apegiano/vanilly-8",
+  "https://www.parfumo.com/Perfumes/apegiano/cherry-13",
+  "https://www.parfumo.com/Perfumes/apegiano/noir-11",
+  "https://www.parfumo.com/Perfumes/apegiano/ghost-10",
+  "https://www.parfumo.com/Perfumes/apegiano/imperio-9",
+  "https://www.parfumo.com/Perfumes/unjust-jewelry/rain-forest-eau-de-parfum",
+  "https://www.parfumo.com/Perfumes/Al_Jazeera/opal",
+  "https://www.parfumo.com/Perfumes/turbuk/lohr-a-visao-do-espelho",
+  "https://www.parfumo.com/Perfumes/18montmartre/tertre",
+  "https://www.parfumo.com/Perfumes/18montmartre/3-a-m",
+  "https://www.parfumo.com/Perfumes/18montmartre/le-chat-d-aristide",
+  "https://www.parfumo.com/Perfumes/18montmartre/le-rouge-bar",
+  "https://www.parfumo.com/Perfumes/18montmartre/je-t-aime",
+  "https://www.parfumo.com/Perfumes/snack-house/19-pomegranate-oud",
+  "https://www.parfumo.com/Perfumes/aura-moniker/malik",
+  "https://www.parfumo.com/Perfumes/aura-moniker/lorenzo",
+  "https://www.parfumo.com/Perfumes/aura-moniker/herbert",
+  "https://www.parfumo.com/Perfumes/aura-moniker/lyndsay",
+  "https://www.parfumo.com/Perfumes/atelier-faye/dawn-in-oslo-deon-in-oseullo",
+  "https://www.parfumo.com/Perfumes/turbuk/bahia-dos-meus-encantos",
+  "https://www.parfumo.com/Perfumes/apegiano/shams-7",
+  "https://www.parfumo.com/Perfumes/arabiyat-prestige/opulence-extrait",
+  "https://www.parfumo.com/Perfumes/aura-moniker/james",
+  "https://www.parfumo.com/Perfumes/aura-moniker/leonardo",
+  "https://www.parfumo.com/Perfumes/aura-moniker/marcello",
+  "https://www.parfumo.com/Perfumes/aura-moniker/alyssa",
+  "https://www.parfumo.com/Perfumes/aura-moniker/gina",
+  "https://www.parfumo.com/Perfumes/aura-moniker/donni",
+  "https://www.parfumo.com/Perfumes/ensar-oud/oud-yusuf-x-kyara-ltd",
+  "https://www.parfumo.com/Perfumes/ensar-oud/eo-1-sultani-triple-agallochum",
+  "https://www.parfumo.com/Perfumes/nose-of-gatsby/kinky",
+  "https://www.parfumo.com/Perfumes/the-dua-brand/mystic-amber-veil"
  ],
- "last_pid": 404546,
+ "last_pid": 404996,
  "pending": {
-  "https://www.parfumo.com/Perfumes/house-of-auronyx/ii-auranos": "2026-12-23",
-  "https://www.parfumo.com/Perfumes/eser/rosaline": "2026-12-23",
-  "https://www.parfumo.com/Perfumes/house-of-heartistry/sandalver-oud-champa": "2026-12-23",
-  "https://www.parfumo.com/Perfumes/kamsari/orans": "2026-12-23",
-  "https://www.parfumo.com/Perfumes/mirisanno/club-oud": "2026-12-23",
-  "https://www.parfumo.com/Perfumes/Medicine/kuszenie": "2026-12-23",
-  "https://www.parfumo.com/Perfumes/nook-hill/chill": "2026-12-23"
+  "https://www.parfumo.com/Perfumes/faan/queen": "2026-12-31",
+  "https://www.parfumo.com/Perfumes/lacinia/aurela": "2026-12-31",
+  "https://www.parfumo.com/Perfumes/house-of-auronyx/v-la-reine-latrice": "2026-12-31",
+  "https://www.parfumo.com/Perfumes/hunayn/cuir-de-russie-perfume-oil": "2026-12-31",
+  "https://www.parfumo.com/Perfumes/hunayn/tabac-qinan-perfume-oil": "2026-12-31",
+  "https://www.parfumo.com/Perfumes/hunayn/sumatran-ghaliya-perfume-oil": "2026-12-31",
+  "https://www.parfumo.com/Perfumes/hunayn/kyara-no-bara-perfume-oil": "2026-12-31",
+  "https://www.parfumo.com/Perfumes/Possets/pavane-eau-de-parfum": "2026-12-31",
+  "https://www.parfumo.com/Perfumes/Possets/silver-vanilla-eau-de-parfum": "2026-12-31",
+  "https://www.parfumo.com/Perfumes/Possets/dance-with-me-eau-de-parfum": "2026-12-31",
+  "https://www.parfumo.com/Perfumes/Possets/the-moon-eau-de-parfum": "2026-12-31",
+  "https://www.parfumo.com/Perfumes/athena-club/slow-burn-hair-body-mist": "2026-12-31"
  },
- "weekly": []
+ "weekly": [
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-dua-brand/cognac-reverie",
+   "brand": "The Dua Brand",
+   "name": "Cognac Reverie",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/52/524eb2_cognac-reverie-the-dua-brand_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/delilah",
+   "brand": "Aura & Moniker",
+   "name": "Delilah",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/74/743c8e_delilah-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/sophia-eliana",
+   "brand": "Aura & Moniker",
+   "name": "Sophia Eliana",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/39/394892_sophia-eliana-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/celine",
+   "brand": "Aura & Moniker",
+   "name": "Celine",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/9b/9ba046_celine-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/zoe",
+   "brand": "Aura & Moniker",
+   "name": "Zoe",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/d1/d19cd9_zoe-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/sophia",
+   "brand": "Aura & Moniker",
+   "name": "Sophia",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/0b/0b794b_sophia-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/enzo",
+   "brand": "Aura & Moniker",
+   "name": "Enzo",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/cb/cbe3ab_enzo-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/ryan",
+   "brand": "Aura & Moniker",
+   "name": "Ryan",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/83/839e93_ryan-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/trevor",
+   "brand": "Aura & Moniker",
+   "name": "Trevor",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/14/147a8e_trevor-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/gordon",
+   "brand": "Aura & Moniker",
+   "name": "Gordon",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/48/482b60_gordon-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/jocelyn",
+   "brand": "Aura & Moniker",
+   "name": "Jocelyn",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/96/964118_jocelyn-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/estelle",
+   "brand": "Aura & Moniker",
+   "name": "Estelle",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/23/239020_estelle-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/nadia",
+   "brand": "Aura & Moniker",
+   "name": "Nadia",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/f8/f8c3fa_nadia-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-social-alchemy/e-elemi",
+   "brand": "The Social Alchemy",
+   "name": "E Elemi",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/33/33af73_e-elemi-the-social-alchemy_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-social-alchemy/d-damascone",
+   "brand": "The Social Alchemy",
+   "name": "D Damascone",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/4c/4cc0f0_d-damascone-the-social-alchemy_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-social-alchemy/c-cacao",
+   "brand": "The Social Alchemy",
+   "name": "C Cacao",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/48/4836ff_c-cacao-the-social-alchemy_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-social-alchemy/b-bergamota",
+   "brand": "The Social Alchemy",
+   "name": "B Bergamota",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/80/803a31_b-bergamota-the-social-alchemy_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/revuele/warm-tuberose-charm",
+   "brand": "Revuele",
+   "name": "Warm Tuberose Charm",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/ca/ca5d2c_warm-tuberose-charm-revuele_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/revuele/amber-pistachio-haze",
+   "brand": "Revuele",
+   "name": "Amber Pistachio Haze",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/31/31d039_amber-pistachio-haze-revuele_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/revuele/lush-jasmine-muse",
+   "brand": "Revuele",
+   "name": "Lush Jasmine Muse",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/ef/ef185f_lush-jasmine-muse-revuele_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/hajri/tubereuse-msk-alrwm",
+   "brand": "Hajri",
+   "name": "Tubereuse",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/b7/b747de_tubereuse-msk-alrwm-hajri_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/yadiy-hadini/vert-noir",
+   "brand": "Yadiy Hadini",
+   "name": "Vert Noir",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/ed/ede941_vert-noir-yadiy-hadini_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/lost-tribe/dirty-soda-v2",
+   "brand": "Lost Tribe",
+   "name": "Dirty Soda v2",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/d2/d2d8d7_dirty-soda-v2-lost-tribe_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/vq/sunny-vanilla",
+   "brand": "VQ",
+   "name": "Sunny Vanilla",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/9f/9f1031_sunny-vanilla-vq_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/vq/beach-blossom",
+   "brand": "VQ",
+   "name": "Beach Blossom",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/09/09a083_beach-blossom-vq_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/vq/island-breeze",
+   "brand": "VQ",
+   "name": "Island Breeze",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/5e/5e4200_island-breeze-vq_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/lost-tribe/dirty-soda-creme",
+   "brand": "Lost Tribe",
+   "name": "Dirty Soda Creme",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/a7/a7d5ed_dirty-soda-creme-lost-tribe_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/mobius/ophelia",
+   "brand": "L'Atelier Möbius",
+   "name": "Ophelia",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/1c/1c0bc0_ophelia-l-atelier-mobius_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/lost-tribe/dirty-soda-purp",
+   "brand": "Lost Tribe",
+   "name": "Dirty Soda Purp",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/a9/a903c2_dirty-soda-purp-lost-tribe_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-dua-brand/desert-chai-night",
+   "brand": "The Dua Brand",
+   "name": "Desert Chai Night",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/10/10b02f_desert-chai-night-the-dua-brand_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/apegiano/amir-12",
+   "brand": "Apegiano",
+   "name": "Amir 12",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/01/0104e8_amir-12-apegiano_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/apegiano/vanilly-8",
+   "brand": "Apegiano",
+   "name": "Vanilly 8",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/a3/a337b9_vanilly-8-apegiano_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/apegiano/cherry-13",
+   "brand": "Apegiano",
+   "name": "Cherry 13",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/4b/4bfcfa_cherry-13-apegiano_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/apegiano/noir-11",
+   "brand": "Apegiano",
+   "name": "Noir 11",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/f9/f92c03_noir-11-apegiano_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/apegiano/ghost-10",
+   "brand": "Apegiano",
+   "name": "Ghost 10",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/fb/fb841c_ghost-10-apegiano_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/apegiano/imperio-9",
+   "brand": "Apegiano",
+   "name": "Imperio 9",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/93/935bde_imperio-9-apegiano_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/unjust-jewelry/rain-forest-eau-de-parfum",
+   "brand": "Unjust Jewelry",
+   "name": "Rain Forest",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/85/8568eb_rain-forest-eau-de-parfum-unjust-jewelry_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/Al_Jazeera/opal",
+   "brand": "Al-Jazeera",
+   "name": "Opal",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/a0/a0edd5_opal-al-jazeera_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/turbuk/lohr-a-visao-do-espelho",
+   "brand": "Turbuk",
+   "name": "Lohr - A Visão do Espelho",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/e6/e6e012_lohr-a-visao-do-espelho-turbuk_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/18montmartre/tertre",
+   "brand": "18Montmartre",
+   "name": "Tertre",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/a6/a68419_tertre-18montmartre_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/18montmartre/3-a-m",
+   "brand": "18Montmartre",
+   "name": "3 a.m.",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/b2/b27d23_3-a-m-18montmartre_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/18montmartre/le-chat-d-aristide",
+   "brand": "18Montmartre",
+   "name": "Le Chat d'Aristide",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/16/166a04_le-chat-d-aristide-18montmartre_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/18montmartre/le-rouge-bar",
+   "brand": "18Montmartre",
+   "name": "Le Rouge Bar",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/94/944f03_le-rouge-bar-18montmartre_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/18montmartre/je-t-aime",
+   "brand": "18Montmartre",
+   "name": "Je t'aime",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/67/675bfe_je-t-aime-18montmartre_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/snack-house/19-pomegranate-oud",
+   "brand": "Snack House",
+   "name": "19 Pomegranate Oud",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/c4/c48ade_19-pomegranate-oud-snack-house_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/malik",
+   "brand": "Aura & Moniker",
+   "name": "Malik",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/31/31af2b_malik-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/lorenzo",
+   "brand": "Aura & Moniker",
+   "name": "Lorenzo",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/f5/f5079e_lorenzo-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/herbert",
+   "brand": "Aura & Moniker",
+   "name": "Herbert",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/93/93f5cf_herbert-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/lyndsay",
+   "brand": "Aura & Moniker",
+   "name": "Lyndsay",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/df/df4731_lyndsay-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/atelier-faye/dawn-in-oslo-deon-in-oseullo",
+   "brand": "Atelier Faye",
+   "name": "Dawn in Oslo",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/c5/c5b6d4_dawn-in-oslo-deon-in-oseullo-atelier-faye_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/turbuk/bahia-dos-meus-encantos",
+   "brand": "Turbuk",
+   "name": "Bahia - Dos Meus Encantos",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/05/05b9c8_bahia-dos-meus-encantos-turbuk_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/apegiano/shams-7",
+   "brand": "Apegiano",
+   "name": "Shams 7",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/f5/f55a3e_shams-7-apegiano_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/arabiyat-prestige/opulence-extrait",
+   "brand": "Arabiyat Prestige",
+   "name": "Opulence",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/5a/5aa3c2_opulence-extrait-arabiyat-prestige_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/james",
+   "brand": "Aura & Moniker",
+   "name": "James",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/27/270960_james-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/leonardo",
+   "brand": "Aura & Moniker",
+   "name": "Leonardo",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/9d/9d7992_leonardo-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/marcello",
+   "brand": "Aura & Moniker",
+   "name": "Marcello",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/9d/9d3192_marcello-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/alyssa",
+   "brand": "Aura & Moniker",
+   "name": "Alyssa",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/03/039ab7_alyssa-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/gina",
+   "brand": "Aura & Moniker",
+   "name": "Gina",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/5a/5a3716_gina-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/aura-moniker/donni",
+   "brand": "Aura & Moniker",
+   "name": "Donni",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/8e/8ed871_donni-aura-moniker_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/ensar-oud/oud-yusuf-x-kyara-ltd",
+   "brand": "Ensar Oud",
+   "name": "Oud Yusuf x Kyara LTD",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/48/48a76c_oud-yusuf-x-kyara-ltd-ensar-oud_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/ensar-oud/eo-1-sultani-triple-agallochum",
+   "brand": "Ensar Oud",
+   "name": "EO 1 Sultani: Triple Agallochum",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/aa/aa81b2_eo-1-sultani-triple-agallochum-ensar-oud_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/nose-of-gatsby/kinky",
+   "brand": "Nose of Gatsby",
+   "name": "Kinky",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/da/da9a5b_kinky-nose-of-gatsby_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-dua-brand/mystic-amber-veil",
+   "brand": "The Dua Brand",
+   "name": "Mystic Amber Veil",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/16/166392_mystic-amber-veil-the-dua-brand_1200.jpg?format=jpg&quality=90"
+  }
+ ]
 }
