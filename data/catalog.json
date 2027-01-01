@@ -32355,5 +32355,167 @@
 "image": "https://media.parfumo.com/perfume_social/16/166392_mystic-amber-veil-the-dua-brand_1200.jpg?format=jpg&quality=90",
 "pid": 404995,
 "posted": "2026-12-31"
+},
+"https://www.parfumo.com/Perfumes/the-dua-brand/hidden-side": {
+"brand": "The Dua Brand",
+"name": "Hidden Side",
+"tier": "інді",
+"notes": [
+"Кориця",
+"Raspberry liqueur",
+"Шафран",
+"Герань",
+"Кедр",
+"Сандал",
+"Лабданум",
+"Уд",
+"Woodleather®"
+],
+"notes_en": [
+"Cinnamon",
+"Raspberry liqueur",
+"Saffron",
+"Bourbon geranium",
+"Cedarwood",
+"Sandalwood",
+"Labdanum",
+"Oud",
+"Woodleather®"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/c3/c33b9a_hidden-side-the-dua-brand_1200.jpg?format=jpg&quality=90",
+"pid": 405006,
+"posted": "2027-01-01"
+},
+"https://www.parfumo.com/Perfumes/the-dua-brand/immortelle-noir": {
+"brand": "The Dua Brand",
+"name": "Immortelle Noir",
+"tier": "інді",
+"notes": [
+"Безсмертник",
+"Троянда",
+"Сандал"
+],
+"notes_en": [
+"Immortelle",
+"Damask rose",
+"Sandalwood"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/f3/f3bf48_immortelle-noir-the-dua-brand_1200.jpg?format=jpg&quality=90",
+"pid": 405007,
+"posted": "2027-01-01"
+},
+"https://www.parfumo.com/Perfumes/Guerlain/rose-yi": {
+"brand": "Guerlain",
+"name": "Rose Yì",
+"tier": "дизайнерський",
+"notes": [
+"Дягель",
+"Троянда",
+"Ладан",
+"Пачулі"
+],
+"notes_en": [
+"Angelica",
+"Grasse rose absolute",
+"Incense",
+"Patchouli"
+],
+"perfumers": [
+"Delphine Jelk"
+],
+"image": "https://media.parfumo.com/perfume_social/09/09415b_rose-yi-guerlain_1200.jpg?format=jpg&quality=90",
+"pid": 405024,
+"posted": "2027-01-01"
+},
+"https://www.parfumo.com/Perfumes/the-dua-brand/pure-blue-serenity": {
+"brand": "The Dua Brand",
+"name": "Pure Blue Serenity",
+"tier": "інді",
+"notes": [
+"Цитрусові ноти",
+"Білі квіти",
+"Мускус"
+],
+"notes_en": [
+"Citrus notes",
+"White blossoms",
+"Musk"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/e0/e07bb2_pure-blue-serenity-the-dua-brand_1200.jpg?format=jpg&quality=90",
+"pid": 405049,
+"posted": "2027-01-01"
+},
+"https://www.parfumo.com/Perfumes/jogi/koh-e-maroke": {
+"brand": "Jogi",
+"name": "Koh-e-Maroke",
+"tier": "інді",
+"notes": [
+"Black ambergris",
+"Амбергріс",
+"Гарденія",
+"Мускус",
+"Mysore sandalwood",
+"Жасмин",
+"Papua oud",
+"Шафран",
+"Троянда",
+"Tibetan musk",
+"Тубероза"
+],
+"notes_en": [
+"Black ambergris",
+"Brown ambergris",
+"Gardenia",
+"Mongolian musk",
+"Mysore sandalwood",
+"Night-blooming jasmine",
+"Papua oud",
+"Saffron",
+"Taif rose",
+"Tibetan musk",
+"Tuberose"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/5b/5b1352_koh-e-maroke-jogi_1200.jpg?format=jpg&quality=90",
+"pid": 405054,
+"posted": "2027-01-01"
+},
+"https://www.parfumo.com/Perfumes/jogi/purple-layl": {
+"brand": "Jogi",
+"name": "Purple Layl",
+"tier": "інді",
+"notes": [
+"Амбергріс",
+"Гарденія",
+"Уд",
+"Мускус",
+"Mysore sandalwood",
+"Неролі",
+"Апельсиновий цвіт",
+"Корінь ірису",
+"Philippine oud",
+"Raspberry leaf absolute",
+"Іланг-іланг"
+],
+"notes_en": [
+"Ambergris",
+"Gardenia",
+"Malayan oud",
+"Mongolian musk",
+"Mysore sandalwood",
+"Neroli",
+"Orange blossom",
+"Orris butter",
+"Philippine oud",
+"Raspberry leaf absolute",
+"Ylang-ylang"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/d5/d5c862_purple-layl-jogi_1200.jpg?format=jpg&quality=90",
+"pid": 405061,
+"posted": "2027-01-01"
 }
 }

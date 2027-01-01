@@ -975,9 +975,15 @@
   "https://www.parfumo.com/Perfumes/ensar-oud/oud-yusuf-x-kyara-ltd",
   "https://www.parfumo.com/Perfumes/ensar-oud/eo-1-sultani-triple-agallochum",
   "https://www.parfumo.com/Perfumes/nose-of-gatsby/kinky",
-  "https://www.parfumo.com/Perfumes/the-dua-brand/mystic-amber-veil"
+  "https://www.parfumo.com/Perfumes/the-dua-brand/mystic-amber-veil",
+  "https://www.parfumo.com/Perfumes/the-dua-brand/hidden-side",
+  "https://www.parfumo.com/Perfumes/the-dua-brand/immortelle-noir",
+  "https://www.parfumo.com/Perfumes/Guerlain/rose-yi",
+  "https://www.parfumo.com/Perfumes/the-dua-brand/pure-blue-serenity",
+  "https://www.parfumo.com/Perfumes/jogi/koh-e-maroke",
+  "https://www.parfumo.com/Perfumes/jogi/purple-layl"
  ],
- "last_pid": 404996,
+ "last_pid": 405072,
  "pending": {
   "https://www.parfumo.com/Perfumes/faan/queen": "2026-12-31",
   "https://www.parfumo.com/Perfumes/lacinia/aurela": "2026-12-31",
@@ -990,7 +996,51 @@
   "https://www.parfumo.com/Perfumes/Possets/silver-vanilla-eau-de-parfum": "2026-12-31",
   "https://www.parfumo.com/Perfumes/Possets/dance-with-me-eau-de-parfum": "2026-12-31",
   "https://www.parfumo.com/Perfumes/Possets/the-moon-eau-de-parfum": "2026-12-31",
-  "https://www.parfumo.com/Perfumes/athena-club/slow-burn-hair-body-mist": "2026-12-31"
+  "https://www.parfumo.com/Perfumes/athena-club/slow-burn-hair-body-mist": "2026-12-31",
+  "https://www.parfumo.com/Perfumes/the-dua-brand/sailing-triumph": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/gamalion/bissap-niogomera": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/gamalion/tombouctou": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/fleurit-parfums/a-l-est": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/snack-house/32-boozy-vanille": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/yas-fragrances/latte-classico": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/the-scentype/saffron-mulled-wine": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/mcobeauty/on-mood": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/mcobeauty/my-ibiza": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/Sephora/c7-candy-cane-frosted-pine": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/blvckout/ruby-crush": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/blvckout/absolut-delight": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/miroir-des-sens/aube-doree": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/miroir-des-sens/eclipse-gourmande": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/miroir-des-sens/songe-pourpre": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/miroir-des-sens/souffle-d-emeraude": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/Marie_Jeanne/cuir-epoxy": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/haeze/down-pour": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/azafah/amber-king": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/walter-s/golden-child": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/nez/1-1-bois-echauffe": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/Naso_di_Raza/agapimu": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/my-geisha/call-me-tuberose": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/my-geisha/3am-desire": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/Massimo_Dutti/tulip-light": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/Massimo_Dutti/bright-orange": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/House_of_Sillage/emerald-reign-limited-edition": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/House_of_Sillage/pure-faith": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/HM/pear-gala": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/maison-aljazi/vanilla-spell": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/Frau_Tonis_Parfum/14-portissol": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/elysian/blueberry-creme-scone": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/elysian/pistachio-matcha-latte": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/zanini/madonna-che-fico": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/bianco-profumo/cuccidati-fig-almond": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/Adopt/night-out": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/jogi/violet-sultan": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/pineward/icefall-2026": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/Duftanker_MGO_Duftmanufaktur/lumen-ex-arido": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/maison-fumee/ghostface": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/krepida/ivolo": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/krepida/runika": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/Firn_Botanical_Fragrance/kahvesi-extrait-de-parfum": "2027-01-01",
+  "https://www.parfumo.com/Perfumes/Firn_Botanical_Fragrance/kahvesi-eau-de-parfum": "2027-01-01"
  },
  "weekly": [
   {
@@ -1433,6 +1483,41 @@
    "name": "Mystic Amber Veil",
    "tier_tag": "інді",
    "image": "https://media.parfumo.com/perfume_social/16/166392_mystic-amber-veil-the-dua-brand_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-dua-brand/hidden-side",
+   "brand": "The Dua Brand",
+   "name": "Hidden Side",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/c3/c33b9a_hidden-side-the-dua-brand_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-dua-brand/immortelle-noir",
+   "brand": "The Dua Brand",
+   "name": "Immortelle Noir",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/f3/f3bf48_immortelle-noir-the-dua-brand_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/the-dua-brand/pure-blue-serenity",
+   "brand": "The Dua Brand",
+   "name": "Pure Blue Serenity",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/e0/e07bb2_pure-blue-serenity-the-dua-brand_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/jogi/koh-e-maroke",
+   "brand": "Jogi",
+   "name": "Koh-e-Maroke",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/5b/5b1352_koh-e-maroke-jogi_1200.jpg?format=jpg&quality=90"
+  },
+  {
+   "url": "https://www.parfumo.com/Perfumes/jogi/purple-layl",
+   "brand": "Jogi",
+   "name": "Purple Layl",
+   "tier_tag": "інді",
+   "image": "https://media.parfumo.com/perfume_social/d5/d5c862_purple-layl-jogi_1200.jpg?format=jpg&quality=90"
   }
  ]
 }
