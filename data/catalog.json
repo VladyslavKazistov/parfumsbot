@@ -32517,5 +32517,2395 @@
 "image": "https://media.parfumo.com/perfume_social/d5/d5c862_purple-layl-jogi_1200.jpg?format=jpg&quality=90",
 "pid": 405061,
 "posted": "2027-01-01"
+},
+"https://www.parfumo.com/Perfumes/athena-club/slow-burn-hair-body-mist": {
+"brand": "Athena Club",
+"name": "Slow Burn",
+"tier": "інді",
+"notes": [
+"Коричневий цукор",
+"Fir resin",
+"Жасмин",
+"Амбергріс",
+"Шафран",
+"Ваніль",
+"Амброве дерево",
+"Кедр",
+"Деревні ноти"
+],
+"notes_en": [
+"Brown sugar",
+"Fir resin",
+"Jasmine",
+"Ambergris",
+"French saffron",
+"Vanilla",
+"Amberwood",
+"Cedar",
+"Woods"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/4a/4a13a9_slow-burn-hair-body-mist-athena-club_1200.jpg?format=jpg&quality=90",
+"pid": 404880,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Possets/the-moon-eau-de-parfum": {
+"brand": "Possets",
+"name": "The Moon",
+"tier": "інді",
+"notes": [
+"Бджолиний віск",
+"Білий мускус"
+],
+"notes_en": [
+"Beeswax",
+"White musk"
+],
+"perfumers": [
+"Fabienne Christenson"
+],
+"image": "https://media.parfumo.com/perfume_social/e5/e568f3_the-moon-eau-de-parfum-possets_1200.jpg?format=jpg&quality=90",
+"pid": 404881,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Possets/dance-with-me-eau-de-parfum": {
+"brand": "Possets",
+"name": "Dance with Me",
+"tier": "інді",
+"notes": [
+"Coumarin",
+"Лаванда",
+"Рожевий грейпфрут",
+"Білий мускус"
+],
+"notes_en": [
+"Coumarin",
+"Lavender",
+"Pink grapefruit",
+"White musk"
+],
+"perfumers": [
+"Fabienne Christenson"
+],
+"image": "https://media.parfumo.com/perfume_social/6b/6be208_dance-with-me-eau-de-parfum-possets_1200.jpg?format=jpg&quality=90",
+"pid": 404882,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Possets/silver-vanilla-eau-de-parfum": {
+"brand": "Possets",
+"name": "Silver Vanilla",
+"tier": "інді",
+"notes": [
+"Ваніль"
+],
+"notes_en": [
+"Vanilla"
+],
+"perfumers": [
+"Fabienne Christenson"
+],
+"image": "https://media.parfumo.com/perfume_social/0c/0c218c_silver-vanilla-eau-de-parfum-possets_1200.jpg?format=jpg&quality=90",
+"pid": 404883,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Possets/pavane-eau-de-parfum": {
+"brand": "Possets",
+"name": "Pavane",
+"tier": "інді",
+"notes": [
+"Полин",
+"Кардамон",
+"Coumarin"
+],
+"notes_en": [
+"Artemisia",
+"Cardamom",
+"Coumarin"
+],
+"perfumers": [
+"Fabienne Christenson"
+],
+"image": "https://media.parfumo.com/perfume_social/95/953668_pavane-eau-de-parfum-possets_1200.jpg?format=jpg&quality=90",
+"pid": 404889,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/lacinia/aurela": {
+"brand": "Lacinia",
+"name": "Auréla",
+"tier": "інді",
+"notes": [
+"Апельсиновий цвіт",
+"Груша",
+"Рожевий перець",
+"Кава",
+"Жасмин",
+"Ветивер",
+"Кедр",
+"Пачулі",
+"Ваніль"
+],
+"notes_en": [
+"Orange blossom",
+"Pear",
+"Pink pepper",
+"Coffee",
+"Jasmine",
+"Vetiver",
+"Cedar",
+"Patchouli",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/f5/f52e07_aurela-lacinia_1200.jpg?format=jpg&quality=90",
+"pid": 404994,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/faan/queen": {
+"brand": "Faan",
+"name": "Queen",
+"tier": "інді",
+"notes": [
+"Вишня",
+"Гвоздика",
+"Апельсиновий цвіт",
+"Рожевий перець",
+"Кашмеран",
+"Жасмин",
+"Амбра",
+"Кава",
+"Пачулі",
+"Ваніль"
+],
+"notes_en": [
+"Cherry",
+"Clove",
+"Orange blossom",
+"Pink pepper",
+"Cashmeran",
+"Jasmine",
+"Orange blossom",
+"Amber",
+"Coffee",
+"Patchouli",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/4c/4cfc07_queen-faan_1200.jpg?format=jpg&quality=90",
+"pid": 404996,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Massimo_Dutti/tulip-light": {
+"brand": "Massimo Dutti",
+"name": "Tulip Light",
+"tier": "інді",
+"notes": [
+"Елемі",
+"Рожевий перець",
+"Сандал",
+"Tulip",
+"Ветивер"
+],
+"notes_en": [
+"Elemi resin",
+"Pink pepper",
+"Sandalwood",
+"Tulip",
+"Vetiver"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/33/33245c_tulip-light-massimo-dutti_1200.jpg?format=jpg&quality=90",
+"pid": 405028,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/my-geisha/3am-desire": {
+"brand": "My Geisha",
+"name": "3AM Desire",
+"tier": "інді",
+"notes": [
+"Насіння моркви",
+"Кориця",
+"Шафран",
+"Листя фіалки",
+"Кокосове молоко",
+"Османтус",
+"Півонія",
+"Троянда",
+"Тубероза",
+"Амбра",
+"Лабданум",
+"Мускус",
+"Пачулі",
+"Боби тонка",
+"Ваніль"
+],
+"notes_en": [
+"Carrot seed",
+"Cinnamon",
+"Saffron",
+"Violet leaf",
+"Coconut milk",
+"Osmanthus",
+"Peony",
+"Rose",
+"Tuberose",
+"Amber",
+"Labdanum",
+"Musk",
+"Patchouli",
+"Tonka bean",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/59/593838_3am-desire-my-geisha_1200.jpg?format=jpg&quality=90",
+"pid": 405029,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/my-geisha/call-me-tuberose": {
+"brand": "My Geisha",
+"name": "Call Me Tuberose",
+"tier": "інді",
+"notes": [
+"Green leaves",
+"Лимон",
+"Персик",
+"Гарденія",
+"Жасмин",
+"Тубероза",
+"Мускус",
+"Сандал",
+"Ваніль"
+],
+"notes_en": [
+"Green leaves",
+"Lemon",
+"Peach",
+"Gardenia",
+"Jasmine",
+"Tuberose",
+"Musk",
+"Sandalwood",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/ea/ea8c0c_call-me-tuberose-my-geisha_1200.jpg?format=jpg&quality=90",
+"pid": 405030,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Naso_di_Raza/agapimu": {
+"brand": "Naso di Raza",
+"name": "Agapimú",
+"tier": "інді",
+"notes": [
+"Амбергріс",
+"Рожевий перець",
+"Мандарин",
+"Карамель",
+"Кмин",
+"Мирра",
+"Кардамон",
+"Himalayan cedar",
+"Мускатний горіх",
+"Пачулі",
+"Nagarmotha",
+"Rosa centifolia",
+"Ладан",
+"Кориця",
+"Уд",
+"Білий мускус"
+],
+"notes_en": [
+"Ambergris",
+"Brazilian pink pepper",
+"Calabrian mandarin orange",
+"Caramel",
+"Egyptian cumin",
+"Egyptian myrrh",
+"Guatemala cardamom",
+"Himalayan cedar",
+"Indonesian nutmeg",
+"Indonesian patchouli",
+"Nagarmotha",
+"Rosa centifolia",
+"Somali frankincense",
+"Somali myrrh",
+"Sri Lankan cinnamon",
+"Thai oud",
+"White musk"
+],
+"perfumers": [
+"Patrick Bodifee"
+],
+"image": "https://media.parfumo.com/perfume_social/d8/d8824d_agapimu-naso-di-raza_1200.jpg?format=jpg&quality=90",
+"pid": 405031,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/walter-s/golden-child": {
+"brand": "Walter's",
+"name": "Golden Child",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Кардамон",
+"Імбир",
+"Green mandarin orange",
+"Лимон",
+"Амбретта",
+"Чорна смородина",
+"Ірис",
+"Груша",
+"Акігалавуд",
+"Амбергріс",
+"Чорний чай",
+"Мінеральні ноти",
+"Мускус",
+"Ветивер"
+],
+"notes_en": [
+"Bergamot",
+"Cardamom",
+"Ginger",
+"Green mandarin orange",
+"Lemon",
+"Ambrette",
+"Blackcurrant",
+"Iris",
+"Pear",
+"Akigalawood®",
+"Ambergris",
+"Black tea",
+"Mineral notes",
+"Musk",
+"Vetiver"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/47/47c384_golden-child-walter-s_1200.jpg?format=jpg&quality=90",
+"pid": 405034,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/azafah/amber-king": {
+"brand": "Azafah",
+"name": "Amber King",
+"tier": "інді",
+"notes": [
+"Ялівець",
+"Рожевий перець",
+"Фіалка",
+"Кориця",
+"Лаванда",
+"Шавлія",
+"Ірис (цукерка)",
+"Амбра",
+"Замша",
+"Боби тонка",
+"Ваніль"
+],
+"notes_en": [
+"Juniper",
+"Pink pepper",
+"Violet",
+"Cinnamon",
+"Lavender",
+"Sage",
+"Toffee",
+"Amber",
+"Suede",
+"Tonka bean",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/b7/b744b5_amber-king-azafah_1200.jpg?format=jpg&quality=90",
+"pid": 405036,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/haeze/down-pour": {
+"brand": "Haeze",
+"name": "Down Pour",
+"tier": "інді",
+"notes": [
+"Альдегіди",
+"Водні ноти",
+"Bitter orange leaf",
+"Апельсиновий цвіт",
+"Water lily",
+"White rose",
+"Кедр",
+"Мускус",
+"Ветивер"
+],
+"notes_en": [
+"Aldehydes",
+"Aquatic notes",
+"Bitter orange leaf",
+"Orange blossom",
+"Water lily",
+"White rose",
+"Cedarwood",
+"Musk",
+"Vetiver"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/40/4077cd_down-pour-haeze_1200.jpg?format=jpg&quality=90",
+"pid": 405037,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Marie_Jeanne/cuir-epoxy": {
+"brand": "Marie Jeanne",
+"name": "Cuir Epoxy",
+"tier": "інді",
+"notes": [
+"Epoxy resin",
+"Madagascan clove leaf",
+"Перець",
+"Greek saffron",
+"Ink",
+"Шкіра",
+"Metal",
+"Paint",
+"Кедр",
+"French Cade juniper",
+"Turkish liquidambar"
+],
+"notes_en": [
+"Epoxy resin",
+"Madagascan clove leaf",
+"Madagascan pepper",
+"Greek saffron",
+"Ink",
+"Leather",
+"Metal",
+"Paint",
+"Chinese cedarwood",
+"French Cade juniper",
+"Turkish liquidambar"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/c6/c6701c_cuir-epoxy-marie-jeanne_1200.jpg?format=jpg&quality=90",
+"pid": 405038,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/miroir-des-sens/souffle-d-emeraude": {
+"brand": "Miroir des Sens",
+"name": "Souffle d'Emeraude",
+"tier": "інді",
+"notes": [
+"Яблуко",
+"Бергамот",
+"Чорна смородина",
+"Персик",
+"Ананас",
+"Малина",
+"Полуниця",
+"Кардамон",
+"Сандал",
+"Фіалка",
+"Амбра",
+"Мускус",
+"Ваніль"
+],
+"notes_en": [
+"Apple",
+"Bergamot",
+"Blackcurrant",
+"Peach",
+"Pineapple",
+"Raspberry",
+"Strawberry",
+"Cardamom",
+"Sandalwood",
+"Violet",
+"Amber",
+"Musk",
+"Vanilla"
+],
+"perfumers": [
+"Emna Doghri"
+],
+"image": "https://media.parfumo.com/perfume_social/01/016e5d_souffle-d-emeraude-miroir-des-sens_1200.jpg?format=jpg&quality=90",
+"pid": 405040,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/miroir-des-sens/songe-pourpre": {
+"brand": "Miroir des Sens",
+"name": "Songe Pourpre",
+"tier": "інді",
+"notes": [
+"Чорна смородина",
+"Персик",
+"Малина",
+"Полуниця",
+"Herbaceous notes",
+"Ірис",
+"Сандал",
+"Амброксан",
+"Мускус"
+],
+"notes_en": [
+"Blackcurrant",
+"Peach",
+"Raspberry",
+"Strawberry",
+"Herbaceous notes",
+"Iris",
+"Sandalwood",
+"Ambroxan",
+"Musk"
+],
+"perfumers": [
+"Emna Doghri"
+],
+"image": "https://media.parfumo.com/perfume_social/db/db088c_songe-pourpre-miroir-des-sens_1200.jpg?format=jpg&quality=90",
+"pid": 405041,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/miroir-des-sens/eclipse-gourmande": {
+"brand": "Miroir des Sens",
+"name": "Eclipse Gourmande",
+"tier": "інді",
+"notes": [
+"Банан",
+"Чорна смородина",
+"Кокос",
+"Лимон",
+"Персик",
+"Малина",
+"Полуниця",
+"Карамель",
+"Ірис",
+"Пачулі",
+"Сандал",
+"Амбра",
+"Бензоїн",
+"Мускус",
+"Ваніль"
+],
+"notes_en": [
+"Banana",
+"Blackcurrant",
+"Coconut",
+"Lemon",
+"Peach",
+"Raspberry",
+"Strawberry",
+"Caramel",
+"Iris",
+"Patchouli",
+"Sandalwood",
+"Amber",
+"Benzoin",
+"Musk",
+"Vanilla"
+],
+"perfumers": [
+"Emna Doghri"
+],
+"image": "https://media.parfumo.com/perfume_social/3c/3cf0e6_eclipse-gourmande-miroir-des-sens_1200.jpg?format=jpg&quality=90",
+"pid": 405042,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/miroir-des-sens/aube-doree": {
+"brand": "Miroir des Sens",
+"name": "Aube Dorée",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Чорна смородина",
+"Грейпфрут",
+"Лимон",
+"Персик",
+"Малина",
+"Полуниця",
+"Імбир",
+"Пачулі",
+"Сандал",
+"Естрагон",
+"Амбра",
+"Мускус"
+],
+"notes_en": [
+"Bergamot",
+"Blackcurrant",
+"Grapefruit",
+"Lemon",
+"Peach",
+"Raspberry",
+"Strawberry",
+"Ginger",
+"Patchouli",
+"Sandalwood",
+"Tarragon",
+"Amber",
+"Musk"
+],
+"perfumers": [
+"Emna Doghri"
+],
+"image": "https://media.parfumo.com/perfume_social/a0/a0b2b9_aube-doree-miroir-des-sens_1200.jpg?format=jpg&quality=90",
+"pid": 405043,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/blvckout/absolut-delight": {
+"brand": "Blvckøut",
+"name": "Absolut Delight",
+"tier": "інді",
+"notes": [
+"Кокос",
+"Праліне",
+"Ванільне морозиво",
+"Мигдаль",
+"Апельсиновий цвіт",
+"Боби тонка",
+"Ваніль",
+"Сандал",
+"Білий мускус"
+],
+"notes_en": [
+"Coconut powder",
+"Praliné",
+"Vanilla ice cream",
+"Almond",
+"Orange blossom",
+"Tonka bean",
+"Bourbon vanilla",
+"Sandalwood",
+"White musk"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/36/36231f_absolut-delight-blvckout_1200.jpg?format=jpg&quality=90",
+"pid": 405044,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/blvckout/ruby-crush": {
+"brand": "Blvckøut",
+"name": "Ruby Crush",
+"tier": "інді",
+"notes": [
+"Ожина",
+"Grenadine",
+"Малина",
+"Мигдаль",
+"Карамель",
+"Фісташка",
+"Мускус",
+"Боби тонка",
+"Ваніль"
+],
+"notes_en": [
+"Blackberry",
+"Grenadine",
+"Raspberry",
+"Almond",
+"Caramel",
+"Pistachio",
+"Musk",
+"Tonka bean",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/4e/4ec74b_ruby-crush-blvckout_1200.jpg?format=jpg&quality=90",
+"pid": 405045,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Sephora/c7-candy-cane-frosted-pine": {
+"brand": "Sephora",
+"name": "C7 Candy Cane + Frosted Pine",
+"tier": "інді",
+"notes": [
+"Candy cane",
+"Frosted pine"
+],
+"notes_en": [
+"Candy cane",
+"Frosted pine"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/32/324276_c7-candy-cane-frosted-pine-sephora_1200.jpg?format=jpg&quality=90",
+"pid": 405050,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/mcobeauty/my-ibiza": {
+"brand": "MCoBeauty",
+"name": "My Ibiza",
+"tier": "інді",
+"notes": [
+"Амбергріс",
+"Лілія"
+],
+"notes_en": [
+"Ambergris",
+"Lily"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/12/127cfa_my-ibiza-mcobeauty_1200.jpg?format=jpg&quality=90",
+"pid": 405052,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/mcobeauty/on-mood": {
+"brand": "MCoBeauty",
+"name": "On Mood",
+"tier": "інді",
+"notes": [
+"Амбра",
+"Ветивер"
+],
+"notes_en": [
+"Amber",
+"Vetiver"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/56/5638e0_on-mood-mcobeauty_1200.jpg?format=jpg&quality=90",
+"pid": 405053,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/the-scentype/saffron-mulled-wine": {
+"brand": "The Scentype",
+"name": "Saffron Mulled Wine",
+"tier": "інді",
+"notes": [
+"Червоний апельсин",
+"Mulled wine",
+"Saffron liqueur",
+"Сандал",
+"Smoked rose",
+"Vanilla rum"
+],
+"notes_en": [
+"Blood orange",
+"Mulled wine",
+"Saffron liqueur",
+"Sandalwood",
+"Smoked rose",
+"Vanilla rum"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/82/82d1c3_saffron-mulled-wine-the-scentype_1200.jpg?format=jpg&quality=90",
+"pid": 405056,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/yas-fragrances/latte-classico": {
+"brand": "Yas Fragrances",
+"name": "Latté Classico",
+"tier": "інді",
+"notes": [
+"Кардамон",
+"Кава",
+"Карамель",
+"Молоко",
+"Мускус",
+"Боби тонка",
+"Ваніль"
+],
+"notes_en": [
+"Cardamom",
+"Coffee",
+"Caramel",
+"Milk",
+"Musk",
+"Tonka bean",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/43/433331_latte-classico-yas-fragrances_1200.jpg?format=jpg&quality=90",
+"pid": 405063,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/snack-house/32-boozy-vanille": {
+"brand": "Snack House",
+"name": "32 Boozy Vanille",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Кокос",
+"Пачулі",
+"Water lily",
+"Амбра",
+"Мускус",
+"Ваніль",
+"Віскі"
+],
+"notes_en": [
+"Bergamot",
+"Coconut",
+"Patchouli",
+"Water lily",
+"Amber",
+"Musk",
+"Vanilla",
+"Whisky"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/c2/c23f25_32-boozy-vanille-snack-house_1200.jpg?format=jpg&quality=90",
+"pid": 405066,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/fleurit-parfums/a-l-est": {
+"brand": "Fleurit Parfums",
+"name": "À L'Est",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Кокос",
+"Грейпфрут",
+"Бензоїн",
+"Жасмин",
+"Ваніль",
+"Амбра",
+"Кедр",
+"Мускус"
+],
+"notes_en": [
+"Bergamot",
+"Coconut",
+"Grapefruit",
+"Benzoin",
+"Jasmine",
+"Vanilla",
+"Amber",
+"Cedarwood",
+"Musk"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/ac/ac8935_a-l-est-fleurit-parfums_1200.jpg?format=jpg&quality=90",
+"pid": 405069,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/gamalion/tombouctou": {
+"brand": "Gamalion",
+"name": "Tombouctou",
+"tier": "інді",
+"notes": [
+"Чорний перець",
+"Ладан",
+"Шафран",
+"Амбра",
+"Шкіра",
+"Уд",
+"Амбергріс",
+"Мускус",
+"Ваніль"
+],
+"notes_en": [
+"Black pepper",
+"Frankincense",
+"Saffron",
+"Amber",
+"Leather",
+"Oud",
+"Ambergris",
+"Musk",
+"Vanilla"
+],
+"perfumers": [
+"Christian Carbonnel a.k.a. Chris Maurice"
+],
+"image": "https://media.parfumo.com/perfume_social/cf/cffe69_tombouctou-gamalion_1200.jpg?format=jpg&quality=90",
+"pid": 405070,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/gamalion/bissap-niogomera": {
+"brand": "Gamalion",
+"name": "Bissap Niogomera",
+"tier": "інді",
+"notes": [
+"Чорна смородина",
+"Чорниця",
+"М'ята",
+"Чай",
+"Гібіскус",
+"Жасмин",
+"Персик",
+"Троянда",
+"Амбра",
+"Малина",
+"Ваніль"
+],
+"notes_en": [
+"Blackcurrant",
+"Blueberry",
+"Mint",
+"Tea",
+"Hibiscus",
+"Jasmine",
+"Peach",
+"Rose",
+"Amber",
+"Raspberry",
+"Vanilla"
+],
+"perfumers": [
+"Christian Carbonnel a.k.a. Chris Maurice"
+],
+"image": "https://media.parfumo.com/perfume_social/5c/5c1df9_bissap-niogomera-gamalion_1200.jpg?format=jpg&quality=90",
+"pid": 405071,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/the-dua-brand/sailing-triumph": {
+"brand": "The Dua Brand",
+"name": "Sailing Triumph",
+"tier": "інді",
+"notes": [
+"Greek eucalyptus",
+"Лимон",
+"Mediterranean santolina",
+"Палісандр",
+"Чорний перець",
+"Бензоїн",
+"Coumarin",
+"Мускатна шавлія",
+"Mediterranean broom",
+"Thai jasmine water",
+"Амбергріс",
+"American sequoia wood",
+"Сандал",
+"Ветивер",
+"Italian birch wood"
+],
+"notes_en": [
+"Greek eucalyptus",
+"Italian lemon",
+"Mediterranean santolina",
+"Thai rosewood",
+"Vietnamese black pepper",
+"Ceylonese benzoin",
+"Coumarin",
+"Italian clary sage",
+"Mediterranean broom",
+"Thai jasmine water",
+"Ambergris",
+"American sequoia wood",
+"Australian sandalwood",
+"Haitian vetiver",
+"Italian birch wood"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/62/620a03_sailing-triumph-the-dua-brand_1200.jpg?format=jpg&quality=90",
+"pid": 405072,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Lancome/idole-berry-latte": {
+"brand": "Lancôme",
+"name": "Idôle Berry Latte",
+"tier": "дизайнерський",
+"notes": [
+"",
+"Троянда",
+"Ваніль",
+"Ube latte"
+],
+"notes_en": [
+"",
+"Grasse may rose",
+"Bourbon vanilla",
+"Ube latte"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/a2/a26c19_idole-berry-latte-lancome_1200.jpg?format=jpg&quality=90",
+"pid": 405073,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/unvanish/tease-my-piano": {
+"brand": "Unvanish",
+"name": "Tease My Piano",
+"tier": "інді",
+"notes": [
+"Яблуко",
+"Чорний перець",
+"Кориця",
+"Малина",
+"Бензоїн",
+"Карамель",
+"Фісташка",
+"Боби тонка",
+"Ваніль",
+"Амброве дерево",
+"Кедр",
+"Мед",
+"Шкіра",
+"Сандал"
+],
+"notes_en": [
+"Apple",
+"Black pepper",
+"Cinnamon",
+"Raspberry",
+"Benzoin",
+"Caramel",
+"Pistachio",
+"Tonka bean",
+"Vanilla",
+"Amberwood",
+"Cedarwood",
+"Honey",
+"Leather",
+"Sandalwood"
+],
+"perfumers": [
+"Maxime Exler"
+],
+"image": "https://media.parfumo.com/perfume_social/53/5341a2_tease-my-piano-unvanish_1200.jpg?format=jpg&quality=90",
+"pid": 405074,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/tone-shop/fresh-fragrance-oil": {
+"brand": "TONE©",
+"name": "Fresh",
+"tier": "інді",
+"notes": [
+"Яблуко",
+"Ладанник",
+"Грейпфрут",
+"Лаванда",
+"Мандарин",
+"Рожевий перець",
+"Спеції",
+"Бергамот",
+"Жасмин",
+"Лайм",
+"Амбра",
+"Кедр",
+"Мускус",
+"Пачулі",
+"Сандал",
+"Тик",
+"Боби тонка"
+],
+"notes_en": [
+"Apple",
+"Cistus",
+"Grapefruit",
+"Lavender",
+"Mandarin orange",
+"Pink pepper",
+"Spices",
+"Bergamot",
+"Jasmine",
+"Lime",
+"Amber",
+"Cedarwood",
+"Musk",
+"Patchouli",
+"Sandalwood",
+"Teak",
+"Tonka bean"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/49/49e945_fresh-fragrance-oil-tone_1200.jpg?format=jpg&quality=90",
+"pid": 405075,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/tone-shop/coconut-fragrance-oil": {
+"brand": "TONE©",
+"name": "Coconut",
+"tier": "інді",
+"notes": [
+"Кава",
+"Жасмин",
+"Груша",
+"Карамель",
+"Кокосова вода",
+"Гарденія",
+"Амбра",
+"Мускус",
+"Пачулі",
+"Сандал",
+"Ваніль"
+],
+"notes_en": [
+"Coffee",
+"Jasmine",
+"Pear",
+"Caramel",
+"Coconut water",
+"Gardenia",
+"Amber",
+"Musk",
+"Patchouli",
+"Sandalwood",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/03/034050_coconut-fragrance-oil-tone_1200.jpg?format=jpg&quality=90",
+"pid": 405076,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/gina-sandrin/gina-sandrin": {
+"brand": "Gina Sandrin",
+"name": "Gina Sandrin",
+"tier": "інді",
+"notes": [
+"Чорниця",
+"Грейпфрут",
+"Мандарин",
+"Жасмин самбак",
+"Лабданум",
+"Апельсиновий цвіт",
+"Amber Xtreme™",
+"Ветивер",
+"Сандал",
+"Боби тонка"
+],
+"notes_en": [
+"Blueberry",
+"Grapefruit",
+"Mandarin orange",
+"Jasmine sambac absolute",
+"Labdanum",
+"Tunisian orange blossom",
+"Amber Xtreme™",
+"Haitian vetiver",
+"Sandalwood",
+"Tonka bean absolute"
+],
+"perfumers": [
+"Céline Barel",
+"Delphine Lebeau-Krowiakj"
+],
+"image": "https://media.parfumo.com/perfume_social/dd/dd6319_gina-sandrin-gina-sandrin_1200.jpg?format=jpg&quality=90",
+"pid": 405077,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/polany/kwiat-paproci": {
+"brand": "Polany",
+"name": "Kwiat Paproci",
+"tier": "інді",
+"notes": [
+"Fern",
+"Квіткові ноти",
+"Кмин",
+"Мед",
+"Амбергріс",
+"Мускус",
+"Корінь ірису",
+"Warm air accord"
+],
+"notes_en": [
+"Fern",
+"Floral notes",
+"Cumin",
+"Honey",
+"Ambergris",
+"Musk",
+"Orris butter",
+"Warm air accord"
+],
+"perfumers": [
+"Zuzanna Ziętek"
+],
+"image": "https://media.parfumo.com/perfume_social/fe/feefa4_kwiat-paproci-polany_1200.jpg?format=jpg&quality=90",
+"pid": 405078,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/polany/lysa-gora": {
+"brand": "Polany",
+"name": "Lysa Gora",
+"tier": "інді",
+"notes": [
+"Шоколад",
+"Дим",
+"Burnt sugar",
+"Гваякове дерево",
+"Шкіра",
+"Сандал",
+"Soil",
+"Стиракс"
+],
+"notes_en": [
+"Chocolate",
+"Smoke",
+"Burnt sugar",
+"Gaiac wood",
+"Leather",
+"Sandalwood",
+"Soil",
+"Styrax"
+],
+"perfumers": [
+"Zuzanna Ziętek"
+],
+"image": "https://media.parfumo.com/perfume_social/80/80561e_lysa-gora-polany_1200.jpg?format=jpg&quality=90",
+"pid": 405079,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/polany/znachor": {
+"brand": "Polany",
+"name": "Znachor",
+"tier": "інді",
+"notes": [
+"Яблуко",
+"Damp soil",
+"Leaves",
+"Водні ноти",
+"Смородина",
+"Шавлія",
+"Coniferous woods",
+"Смоли"
+],
+"notes_en": [
+"Apple",
+"Damp soil",
+"Leaves",
+"Aquatic notes",
+"Currant",
+"Sage",
+"Coniferous woods",
+"Resins"
+],
+"perfumers": [
+"Zuzanna Ziętek"
+],
+"image": "https://media.parfumo.com/perfume_social/c3/c33d03_znachor-polany_1200.jpg?format=jpg&quality=90",
+"pid": 405080,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/nbdy/atlas-dore": {
+"brand": "NBDY",
+"name": "Atlas Doré",
+"tier": "інді",
+"notes": [
+"Базилік",
+"Бергамот",
+"Кардамон",
+"Ананас",
+"Кипарис",
+"Елемі",
+"Жасмин",
+"Неролі",
+"Амбра",
+"Кедр",
+"Мох",
+"Пачулі",
+"Ветивер"
+],
+"notes_en": [
+"Basil",
+"Bergamot",
+"Cardamom",
+"Pineapple",
+"Cypress",
+"Elemi resin",
+"Jasmine",
+"Neroli",
+"Amber",
+"Cedarwood",
+"Moss",
+"Patchouli",
+"Vetiver"
+],
+"perfumers": [
+"Christian Provenzano"
+],
+"image": "https://media.parfumo.com/perfume_social/5c/5c3605_atlas-dore-nbdy_1200.jpg?format=jpg&quality=90",
+"pid": 405081,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Louis_Vuitton/ombre-nomade-x-keith-haring": {
+"brand": "Louis Vuitton",
+"name": "Ombre Nomade x Keith Haring",
+"tier": "люкс",
+"notes": [],
+"notes_en": [],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/fe/fef2be_ombre-nomade-x-keith-haring-louis-vuitton_1200.jpg?format=jpg&quality=90",
+"pid": 405082,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Louis_Vuitton/imagination-x-keith-haring": {
+"brand": "Louis Vuitton",
+"name": "Imagination x Keith Haring",
+"tier": "люкс",
+"notes": [],
+"notes_en": [],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/32/329845_imagination-x-keith-haring-louis-vuitton_1200.jpg?format=jpg&quality=90",
+"pid": 405083,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Louis_Vuitton/attrape-reves-x-keith-haring": {
+"brand": "Louis Vuitton",
+"name": "Attrape-Rêves x Keith Haring",
+"tier": "люкс",
+"notes": [],
+"notes_en": [],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/ad/adfdf6_attrape-reves-x-keith-haring-louis-vuitton_1200.jpg?format=jpg&quality=90",
+"pid": 405084,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/logos-fragrances/sobek": {
+"brand": "Logos Fragrances",
+"name": "Sobek",
+"tier": "інді",
+"notes": [
+"Водні ноти",
+"Мандарин",
+"Малина",
+"Шафран",
+"Спеції",
+"Землисті ноти",
+"Мед",
+"Жасмин",
+"Mud",
+"Орхідея",
+"Османтус",
+"Троянда",
+"Амбра",
+"Шкіра",
+"Уд",
+"Ветивер",
+"Деревні ноти"
+],
+"notes_en": [
+"Aquatic notes",
+"Mandarin orange",
+"Raspberry",
+"Saffron",
+"Spices",
+"Earthy notes",
+"Honey",
+"Jasmine",
+"Mud",
+"Orchid",
+"Osmanthus",
+"Rose",
+"Amber",
+"Leather",
+"Oud",
+"Vetiver",
+"Woody notes"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/8e/8e8814_sobek-logos-fragrances_1200.jpg?format=jpg&quality=90",
+"pid": 405085,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/the-dua-brand/dark-opium": {
+"brand": "The Dua Brand",
+"name": "Dark Opium",
+"tier": "інді",
+"notes": [
+"Апельсиновий цвіт",
+"Груша",
+"Рожевий перець",
+"Кава",
+"Жасмин",
+"Кедр",
+"Пачулі",
+"Ваніль"
+],
+"notes_en": [
+"Orange blossom",
+"Pear",
+"Pink pepper",
+"Coffee",
+"Jasmine",
+"Cedarwood",
+"Patchouli",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/85/85efa7_dark-opium-the-dua-brand_1200.jpg?format=jpg&quality=90",
+"pid": 405086,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/the-dua-brand/change-of-mind": {
+"brand": "The Dua Brand",
+"name": "Change of Mind",
+"tier": "інді",
+"notes": [
+"Кардамон",
+"Грейпфрут",
+"Чорний чай",
+"Апельсиновий цвіт",
+"Шкіра",
+"Пачулі"
+],
+"notes_en": [
+"Cardamom",
+"Grapefruit",
+"Black tea",
+"Orange blossom",
+"Leather",
+"Patchouli"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/a8/a86714_change-of-mind-the-dua-brand_1200.jpg?format=jpg&quality=90",
+"pid": 405087,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/the-dua-brand/sweet-milk-orchid": {
+"brand": "The Dua Brand",
+"name": "Sweet Milk Orchid",
+"tier": "інді",
+"notes": [
+"Coconut cream",
+"Інжирне молоко",
+"Магнолія",
+"Ваніль",
+"Macadamia milk",
+"Сандал"
+],
+"notes_en": [
+"Coconut cream",
+"Fig milk",
+"Magnolia",
+"Vanilla orchid",
+"Macadamia milk",
+"Sandalwood"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/71/71aaea_sweet-milk-orchid-the-dua-brand_1200.jpg?format=jpg&quality=90",
+"pid": 405088,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/the-dua-brand/spotlight-siren": {
+"brand": "The Dua Brand",
+"name": "Spotlight Siren",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Мандарин",
+"Персик",
+"Іланг-іланг",
+"Гвоздика (квітка)",
+"Ірис",
+"Жасмин",
+"Пачулі",
+"Троянда",
+"Лабданум",
+"Сандал",
+"Ваніль",
+"Білий мускус"
+],
+"notes_en": [
+"Bergamot",
+"Mandarin orange",
+"Peach",
+"Ylang-ylang",
+"Carnation",
+"Iris",
+"Jasmine",
+"Patchouli",
+"Rose",
+"Labdanum",
+"Sandalwood",
+"Vanilla",
+"White musk"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/d9/d94dab_spotlight-siren-the-dua-brand_1200.jpg?format=jpg&quality=90",
+"pid": 405089,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Angela_Flanders/figue-noire-2026": {
+"brand": "Angela Flanders",
+"name": "Figue Noire",
+"tier": "інді",
+"notes": [
+"Exotic spices",
+"Іланг-іланг",
+"Інжир",
+"Троянда",
+"Амбра",
+"Лабданум",
+"Пачулі",
+"Боби тонка"
+],
+"notes_en": [
+"Exotic spices",
+"Ylang-ylang",
+"Fig",
+"Rose",
+"Amber",
+"Labdanum",
+"Patchouli",
+"Tonka bean"
+],
+"perfumers": [
+"Kate Flanders Evans"
+],
+"image": "https://media.parfumo.com/perfume_social/48/489d84_figue-noire-2026-angela-flanders_1200.jpg?format=jpg&quality=90",
+"pid": 405090,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Guerlain/la-petite-robe-noire-cherry": {
+"brand": "Guerlain",
+"name": "La Petite Robe Noire Cherry",
+"tier": "дизайнерський",
+"notes": [
+"Троянда",
+"Пачулі",
+"Sour cherry"
+],
+"notes_en": [
+"Grasse may rose absolute",
+"Patchouli",
+"Sour cherry"
+],
+"perfumers": [
+"Delphine Jelk"
+],
+"image": "https://media.parfumo.com/perfume_social/69/69fe5e_la-petite-robe-noire-cherry-guerlain_1200.jpg?format=jpg&quality=90",
+"pid": 405092,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Tom_Ford/noir-extreme-l-eau": {
+"brand": "Tom Ford",
+"name": "Noir Extreme L'Eau",
+"tier": "дизайнерський",
+"notes": [
+"Амбра",
+"Мускатна шавлія",
+"Kulfi",
+"Мускатний горіх",
+"Сандал",
+"Сонячні ноти"
+],
+"notes_en": [
+"Amber",
+"Clary sage",
+"Kulfi",
+"Nutmeg",
+"Sandalwood",
+"Solar note"
+],
+"perfumers": [
+"Sonia Constant"
+],
+"image": "https://media.parfumo.com/perfume_social/2b/2b0137_noir-extreme-l-eau-tom-ford_1200.jpg?format=jpg&quality=90",
+"pid": 405093,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/logos-fragrances/akhenaton": {
+"brand": "Logos Fragrances",
+"name": "Akhenaton",
+"tier": "інді",
+"notes": [
+"Кардамон",
+"Кориця",
+"Какао",
+"Кава",
+"Апельсин",
+"Рожевий перець",
+"Шафран",
+"Гвоздика",
+"Фінік",
+"Ірис",
+"Мирра",
+"Слива",
+"Троянда",
+"Лабданум",
+"Шкіра",
+"Дубовий мох",
+"Уд",
+"Пачулі",
+"Тютюн",
+"Боби тонка"
+],
+"notes_en": [
+"Cardamom",
+"Cinnamon",
+"Cocoa",
+"Coffee",
+"Orange",
+"Pink pepper",
+"Saffron",
+"Clove",
+"Date",
+"Iris",
+"Myrrh",
+"Plum",
+"Rose",
+"Labdanum",
+"Leather",
+"Oakmoss",
+"Oud",
+"Patchouli",
+"Tobacco",
+"Tonka bean"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/f4/f4b3ae_akhenaton-logos-fragrances_1200.jpg?format=jpg&quality=90",
+"pid": 405094,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/logos-fragrances/taweret": {
+"brand": "Logos Fragrances",
+"name": "Taweret",
+"tier": "інді",
+"notes": [
+"Елемі",
+"Цукор",
+"Ладан",
+"Ваніль",
+"Амбра",
+"Боби тонка"
+],
+"notes_en": [
+"Elemi resin",
+"Sugar",
+"Incense",
+"Vanilla",
+"Amber",
+"Frankincense",
+"Tonka bean"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/2b/2bde72_taweret-logos-fragrances_1200.jpg?format=jpg&quality=90",
+"pid": 405095,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Lise_Watier/neiges-d-ambre": {
+"brand": "Lise Watier",
+"name": "Neiges d'Ambre",
+"tier": "інді",
+"notes": [
+"Фіалка",
+"White iris",
+"Кардамон",
+"Кмин",
+"Амбра",
+"Сандал"
+],
+"notes_en": [
+"Violet",
+"White iris",
+"Cardamom",
+"Cumin",
+"Amber",
+"Sandalwood"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/18/185b32_neiges-d-ambre-lise-watier_1200.jpg?format=jpg&quality=90",
+"pid": 405096,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/mabelle-o-rama/signal-504": {
+"brand": "Mabelle O'Rama",
+"name": "Signal 504",
+"tier": "інді",
+"notes": [
+"Berries",
+"Green mandarin orange",
+"Cloud accord",
+"Milky notes",
+"Сіль",
+"Мускус",
+"Сандал",
+"Ветивер"
+],
+"notes_en": [
+"Berries",
+"Green mandarin orange",
+"Cloud accord",
+"Milky notes",
+"Salty notes",
+"Musk",
+"Sandalwood",
+"Vetiver"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/35/35d188_signal-504-mabelle-o-rama_1200.jpg?format=jpg&quality=90",
+"pid": 405100,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/jean-marc-paris/love-peony": {
+"brand": "Jean Marc Paris",
+"name": "Love & Peony",
+"tier": "інді",
+"notes": [
+"Мандарин",
+"Wild berries",
+"Жасмин",
+"Апельсиновий цвіт",
+"Pink peony",
+"Water lily",
+"Пачулі",
+"Сандал",
+"Боби тонка"
+],
+"notes_en": [
+"Mandarin orange",
+"Wild berries",
+"Jasmine",
+"Orange blossom",
+"Pink peony",
+"Water lily",
+"Patchouli",
+"Sandalwood",
+"Tonka bean"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/fe/fee842_love-peony-jean-marc-paris_1200.jpg?format=jpg&quality=90",
+"pid": 405101,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/oakcha/fragaria-script": {
+"brand": "Oakcha",
+"name": "Fragaria Script",
+"tier": "масмаркет",
+"notes": [
+"Чорна смородина",
+"Слива",
+"Полуниця",
+"Apple blossom",
+"Лілія",
+"Red poppy",
+"Амбра",
+"Цукор",
+"Боби тонка"
+],
+"notes_en": [
+"Blackcurrant",
+"Plum",
+"Strawberry",
+"Apple blossom",
+"Lily",
+"Red poppy",
+"Amber",
+"Sugar",
+"Tonka bean"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/d8/d80177_fragaria-script-oakcha_1200.jpg?format=jpg&quality=90",
+"pid": 405102,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/scents-of-pluto/smoked-osmanthus": {
+"brand": "Scents of P.L.T.O",
+"name": "Smoked Osmanthus",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Персик",
+"",
+"Чорний чай",
+"Ginseng",
+"Кедр",
+"Гваякове дерево",
+"Мускус",
+"Ветивер"
+],
+"notes_en": [
+"Bergamot",
+"Peach",
+"",
+"Black tea",
+"Ginseng",
+"Cedarwood",
+"Gaiac wood",
+"Musk",
+"Vetiver"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/ba/babd70_smoked-osmanthus-scents-of-p-l-t-o_1200.jpg?format=jpg&quality=90",
+"pid": 405103,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/al-absar/titan-black-tytan-black": {
+"brand": "Al Absar",
+"name": "Titan Black",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Green mandarin orange",
+"Малина",
+"Кардамон",
+"Мускатна шавлія",
+"Лаванда",
+"Шкіра",
+"Wolfwood"
+],
+"notes_en": [
+"Bergamot",
+"Green mandarin orange",
+"Raspberry",
+"Cardamom",
+"Clary sage",
+"Lavender",
+"Leather",
+"Wolfwood"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/8e/8ecdad_titan-black-tytan-black-al-absar_1200.jpg?format=jpg&quality=90",
+"pid": 405105,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/al-absar/ghazal-silver-ghzal-silver": {
+"brand": "Al Absar",
+"name": "Ghazal Silver",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Груша",
+"Рожевий перець",
+"Кедр",
+"Жасмин самбак",
+"Боби тонка",
+"Амбергріс",
+"Дубовий мох",
+"Сандал",
+"Tonkin musk"
+],
+"notes_en": [
+"Bergamot",
+"Pear",
+"Pink pepper",
+"Cedarwood",
+"Jasmine sambac",
+"Tonka bean",
+"Ambergris",
+"Oakmoss",
+"Sandalwood",
+"Tonkin musk"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/55/55a27c_ghazal-silver-ghzal-silver-al-absar_1200.jpg?format=jpg&quality=90",
+"pid": 405106,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/al-absar/ghazal-gold-ghzal": {
+"brand": "Al Absar",
+"name": "Ghazal Gold",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Кардамон",
+"Персик",
+"Жасмин",
+"Апельсиновий цвіт",
+"Іланг-іланг",
+"Амбергріс",
+"Бензоїн",
+"Ваніль"
+],
+"notes_en": [
+"Bergamot",
+"Cardamom",
+"Peach",
+"Jasmine",
+"Orange blossom",
+"Ylang-ylang",
+"Ambergris",
+"Benzoin",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/45/452bb0_ghazal-gold-ghzal-al-absar_1200.jpg?format=jpg&quality=90",
+"pid": 405107,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/jogi/eid": {
+"brand": "Jogi",
+"name": "Eid",
+"tier": "інді",
+"notes": [
+"Амбергріс",
+"Троянда",
+"Burmese oud",
+"Мускус",
+"Mysore sandalwood",
+"Уд",
+"Papua oud"
+],
+"notes_en": [
+"Ambergris",
+"Bulgarian rose",
+"Burmese oud",
+"Kashmiri deer musk",
+"Mysore sandalwood",
+"Oud",
+"Papua oud",
+"Rose",
+"Thai oud"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/76/7619c1_eid-jogi_1200.jpg?format=jpg&quality=90",
+"pid": 405111,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Fragonard/tubereuse": {
+"brand": "Fragonard",
+"name": "Tubéreuse",
+"tier": "інді",
+"notes": [
+"Бергамот",
+"Green mandarin orange",
+"Тубероза",
+"Lemon petitgrain",
+"Іланг-іланг",
+"Амбра",
+"Мускус"
+],
+"notes_en": [
+"Bergamot",
+"Green mandarin orange",
+"Grasse tuberose absolute",
+"Lemon petitgrain",
+"Ylang-ylang",
+"Amber",
+"Musk"
+],
+"perfumers": [
+"Quentin Bisch"
+],
+"image": "https://media.parfumo.com/perfume_social/be/bec634_tubereuse-fragonard_1200.jpg?format=jpg&quality=90",
+"pid": 405112,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/Black_Phoenix_Alchemy_Lab/cribbage-egg-nog": {
+"brand": "Black Phoenix Alchemy Lab",
+"name": "Cribbage & Egg Nog",
+"tier": "інді",
+"notes": [
+"Egg-nog",
+"Playing card",
+"Walnut wood"
+],
+"notes_en": [
+"Egg-nog",
+"Playing card",
+"Walnut wood"
+],
+"perfumers": [
+"Elizabeth Moriarty Barrial"
+],
+"image": "https://media.parfumo.com/perfume_social/20/20c982_cribbage-egg-nog-black-phoenix-alchemy-lab_1200.jpg?format=jpg&quality=90",
+"pid": 405113,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/artis-di-voce/3305-cedar-grove-3305-songxiangzhilin": {
+"brand": "ARTiS di Voce",
+"name": "3305 Cedar Grove",
+"tier": "інді",
+"notes": [
+"Конвалія",
+"Білі квіти",
+"Гваякове дерево",
+"Кедр",
+"Мускус"
+],
+"notes_en": [
+"Lily of the valley",
+"White blossoms",
+"Gaiac wood",
+"Cedarwood",
+"Musk"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/15/159e4d_3305-cedar-grove-3305-songxiangzhilin-artis-di-voce_1200.jpg?format=jpg&quality=90",
+"pid": 405118,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/seven-secrets/razz-fantasy": {
+"brand": "Seven Secrets",
+"name": "Razz Fantasy",
+"tier": "інді",
+"notes": [
+"Малина"
+],
+"notes_en": [
+"Raspberry"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/8a/8aabe9_razz-fantasy-seven-secrets_1200.jpg?format=jpg&quality=90",
+"pid": 405119,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/seven-secrets/dark-vibe": {
+"brand": "Seven Secrets",
+"name": "Dark Vibe",
+"tier": "інді",
+"notes": [
+"Амбра",
+"Спеції",
+"Ваніль"
+],
+"notes_en": [
+"Amber",
+"Spices",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/ce/ce4fbf_dark-vibe-seven-secrets_1200.jpg?format=jpg&quality=90",
+"pid": 405120,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/seven-secrets/golden-brew": {
+"brand": "Seven Secrets",
+"name": "Golden Brew",
+"tier": "інді",
+"notes": [
+"Мигдаль",
+"Карамель",
+"Мускус",
+"Ваніль"
+],
+"notes_en": [
+"Almond",
+"Caramel",
+"Musk",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/12/1296f2_golden-brew-seven-secrets_1200.jpg?format=jpg&quality=90",
+"pid": 405121,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/mcobeauty/night-spot": {
+"brand": "MCoBeauty",
+"name": "Night Spot",
+"tier": "інді",
+"notes": [
+"Рожевий перець",
+"Ром",
+"Тютюн",
+"Ваніль"
+],
+"notes_en": [
+"Pink pepper",
+"Rum absolute",
+"Tobacco",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/ee/ee8f4e_night-spot-mcobeauty_1200.jpg?format=jpg&quality=90",
+"pid": 405122,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/mabra-parfums/metal-tonka": {
+"brand": "Mabra Parfums",
+"name": "Metal Tonka",
+"tier": "інді",
+"notes": [
+"Тютюн",
+"Боби тонка",
+"Амбра",
+"Мед"
+],
+"notes_en": [
+"Tobacco",
+"Tonka bean",
+"Amber",
+"Honey"
+],
+"perfumers": [
+"Brahim Mohamed"
+],
+"image": "https://media.parfumo.com/perfume_social/d7/d79a42_metal-tonka-mabra-parfums_1200.jpg?format=jpg&quality=90",
+"pid": 405123,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/seven-secrets/crimson-dream": {
+"brand": "Seven Secrets",
+"name": "Crimson Dream",
+"tier": "інді",
+"notes": [
+"Фруктові ноти",
+"Солодкі ноти"
+],
+"notes_en": [
+"Fruity notes",
+"Sweet notes"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/c8/c860e9_crimson-dream-seven-secrets_1200.jpg?format=jpg&quality=90",
+"pid": 405124,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/seven-secrets/sunlit-flora": {
+"brand": "Seven Secrets",
+"name": "Sunlit Flora",
+"tier": "інді",
+"notes": [
+"Квіткові ноти",
+"Солодкі ноти"
+],
+"notes_en": [
+"Floral notes",
+"Sweet notes"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/cc/ccc6d2_sunlit-flora-seven-secrets_1200.jpg?format=jpg&quality=90",
+"pid": 405125,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/the-dua-brand/toasted-caramel-waffle-cone": {
+"brand": "The Dua Brand",
+"name": "Toasted Caramel Waffle Cone",
+"tier": "інді",
+"notes": [
+"Brown butter",
+"Maple sugar",
+"Waffle cone",
+"Salted caramel",
+"Vanilla custard",
+"Caramelized brown sugar",
+"Вершки",
+"Roasted tonka bean"
+],
+"notes_en": [
+"Brown butter",
+"Maple sugar",
+"Waffle cone",
+"Salted caramel",
+"Vanilla custard",
+"Caramelized brown sugar",
+"Cream",
+"Roasted tonka bean"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/46/461e01_toasted-caramel-waffle-cone-the-dua-brand_1200.jpg?format=jpg&quality=90",
+"pid": 405126,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/mcobeauty/hit-the-snooze": {
+"brand": "MCoBeauty",
+"name": "Hit the Snooze",
+"tier": "інді",
+"notes": [
+"Кашеміровий мускус",
+"Ірис",
+"Груша",
+"White lily"
+],
+"notes_en": [
+"Cashmere musk",
+"Iris",
+"Pear",
+"White lily"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/b9/b99c39_hit-the-snooze-mcobeauty_1200.jpg?format=jpg&quality=90",
+"pid": 405127,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/seven-secrets/etoile": {
+"brand": "Seven Secrets",
+"name": "Étoile",
+"tier": "інді",
+"notes": [
+"Квіткові ноти",
+"Груша",
+"Ваніль"
+],
+"notes_en": [
+"Floral notes",
+"Pear",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/5b/5b71d9_etoile-seven-secrets_1200.jpg?format=jpg&quality=90",
+"pid": 405128,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/seven-secrets/glow": {
+"brand": "Seven Secrets",
+"name": "Glow",
+"tier": "інді",
+"notes": [
+"Амбра",
+"Квіткові ноти",
+"Фруктові ноти"
+],
+"notes_en": [
+"Amber",
+"Floral notes",
+"Fruity notes"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/06/063e0f_glow-seven-secrets_1200.jpg?format=jpg&quality=90",
+"pid": 405129,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/vizzari-collection/lira": {
+"brand": "Vizzari Collection",
+"name": "Lira",
+"tier": "інді",
+"notes": [
+"Кокос",
+"Пало санто",
+"Боби тонка",
+"Ваніль",
+"Білий мускус"
+],
+"notes_en": [
+"Coconut powder",
+"Palo Santo",
+"Tonka bean",
+"Vanilla",
+"White musk"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/20/20449e_lira-vizzari-collection_1200.jpg?format=jpg&quality=90",
+"pid": 405130,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/vizzari-collection/orion": {
+"brand": "Vizzari Collection",
+"name": "Orion",
+"tier": "інді",
+"notes": [
+"Кардамон",
+"Кориця",
+"Імбир",
+"Candied fruits",
+"Праліне",
+"Білі квіти",
+"Arabica coffee",
+"Бензоїн",
+"Мускус",
+"Боби тонка",
+"Ваніль"
+],
+"notes_en": [
+"Cardamom",
+"Cinnamon",
+"Ginger",
+"Candied fruits",
+"Praliné",
+"White blossoms",
+"Arabica coffee",
+"Benzoin",
+"Musk",
+"Tonka bean",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/2c/2c1b56_orion-vizzari-collection_1200.jpg?format=jpg&quality=90",
+"pid": 405131,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/vizzari-collection/jana": {
+"brand": "Vizzari Collection",
+"name": "Jana",
+"tier": "інді",
+"notes": [
+"Вишня",
+"Рожевий перець",
+"Троянда",
+"Червоні фрукти"
+],
+"notes_en": [
+"Cherry",
+"Pink pepper",
+"Bulgarian rose",
+"Turkish rose",
+"Red fruits"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/ee/ee574a_jana-vizzari-collection_1200.jpg?format=jpg&quality=90",
+"pid": 405132,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/vizzari-collection/glory": {
+"brand": "Vizzari Collection",
+"name": "Glory",
+"tier": "інді",
+"notes": [
+"Імбир",
+"Квіткові ноти",
+"Мандарин",
+"Магнолія",
+"Неролі",
+"Амбра",
+"Сандал",
+"Ваніль"
+],
+"notes_en": [
+"Australian ginger",
+"Floral notes",
+"Mandarin orange",
+"Magnolia",
+"Neroli",
+"Amber",
+"Sandalwood",
+"Vanilla"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/c8/c8d03d_glory-vizzari-collection_1200.jpg?format=jpg&quality=90",
+"pid": 405133,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/lost-tribe/zeta-ltd": {
+"brand": "Lost Tribe",
+"name": "Zeta LTD",
+"tier": "інді",
+"notes": [
+"Кориця",
+"Цибетин",
+"Гвоздика",
+"Мускатний горіх",
+"Амбра",
+"Ваніль",
+"Боби тонка",
+"Кедр",
+"Kyara oud",
+"Мускус",
+"Пало санто",
+"Pumpkin pie spice",
+"Сандал"
+],
+"notes_en": [
+"Cinnamon",
+"Civet",
+"Clove",
+"Nutmeg",
+"Amber",
+"French vanilla",
+"Tonka bean",
+"Cedarwood",
+"Kyara oud",
+"Mongolian deer musk",
+"Palo Santo",
+"Pumpkin pie spice",
+"Sandalwood"
+],
+"perfumers": [
+"Mathew Schmuelian"
+],
+"image": "https://media.parfumo.com/perfume_social/1c/1c7029_zeta-ltd-lost-tribe_1200.jpg?format=jpg&quality=90",
+"pid": 405135,
+"posted": "2027-01-02"
+},
+"https://www.parfumo.com/Perfumes/frankie-and-june/metallic-plum": {
+"brand": "Frankie and June",
+"name": "Metallic Plum",
+"tier": "інді",
+"notes": [
+"Black plum",
+"Грейпфрут",
+"Петітгрейн",
+"Plum peel",
+"Жасмин",
+"Металеві ноти",
+"Minerals",
+"Мускус",
+"Пудрові ноти",
+"Камінь",
+"Амбра",
+"Iron",
+"Пара"
+],
+"notes_en": [
+"Black plum",
+"Grapefruit",
+"Petitgrain",
+"Plum peel",
+"Jasmine",
+"Metallic notes",
+"Minerals",
+"Musk",
+"Powdery notes",
+"Stone",
+"Amber",
+"Iron",
+"Metallic notes",
+"Musk",
+"Powder",
+"Steam"
+],
+"perfumers": [],
+"image": "https://media.parfumo.com/perfume_social/7c/7c7cb5_metallic-plum-frankie-and-june_1200.jpg?format=jpg&quality=90",
+"pid": 405142,
+"posted": "2027-01-02"
 }
 }
